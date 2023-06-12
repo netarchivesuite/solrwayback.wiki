@@ -1,0 +1,1 @@
+This roadmap is meant as an outline of features to come in SolrWayback. 
