@@ -1,4 +1,15 @@
-SolrWayback comes with multiple features. :
+This wiki site contains an overview of features available in SolrWayback. The following features are described below:
+* [Text Search](#text-search)
+* [Link Graphs](#interactive-link-graph--ingoingoutgoing--for-domains)
+* [Wordclouds](#domain-wordclouds)
+* [N-grams](#n-gram-visualisations)
+* [Search result visualisation by domain](#visualisation-of-search-result-by-domain)
+* [Image Search](#image-search)
+* [Image Geo Search](#image-geo-search)
+* [Search by upload](#search-by-upload)
+* [Export](#export-to-warc-files)
+* [Alternative playback](#alternative-playback-engine)
+
 ## Text Search 
 SolrWayback have many possibilities for discovery. One of these is free text search in all resources (HTML pages, PDFs, metadata for different media types, URLs, etc.).
 
