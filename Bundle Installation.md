@@ -1,4 +1,4 @@
-# SolrWayback software bundle 4 install guide
+# SolrWayback bundle installation guide
 
 Through this bundle installation you will have a fully working SolrWayback installation. Here you are able to index, search and playback web pages from your WARC files.
 The bundle contains Solr, the warc-indexer tool and SolrWayback installed on a Tomcat webserver.
