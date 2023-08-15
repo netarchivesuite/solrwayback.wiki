@@ -47,16 +47,16 @@ After this the single shard can be [split](https://solr.apache.org/guide/solr/9_
 
 Below follows a step-by-step guide on how to use SolrWayback with a Solr 9 Cloud running on a single Solr node on a single machine. This setup does not provide redundancy (replicas) due to its single-machine nature, but scales well with hardware if the number of shards is increased.
 
-Download Solr from the [Apache Solr homepage](https://solr.apache.org/downloads.html). As of 2024-05-12 the [webarchive-discovery](https://github.com/ukwa/webarchive-discovery) project has schemas for Solr 7 (deprecated) and Solr 9. When Solr 10 is released, it _might_ be able to use Solr 9 schemas. In this example we'll use the binary release of Solr 9.2.1:
+Download Solr from the [Apache Solr homepage](https://solr.apache.org/downloads.html). As of 2024-05-12 the [webarchive-discovery](https://github.com/ukwa/webarchive-discovery) project has schemas for Solr 7 (deprecated) and Solr 9. When Solr 10 is released, it _might_ be able to use Solr 9 schemas. In this example we'll use the binary release of Solr 9.3.0:
 
 ```
-wget 'https://www.apache.org/dyn/closer.lua/solr/solr/9.2.1/solr-9.2.1.tgz?action=download' -O solr-9.2.1.tgz
+wget 'https://www.apache.org/dyn/closer.lua/solr/solr/9.3.0/solr-9.3.0.tgz?action=download' -O solr-9.3.0.tgz
 ```
 
 Unpack Solr, rename the folder:
 ```
-tar xovf solr-9.2.1.tgz
-mv solr-9.2.1 solr-9
+tar xovf solr-9.3.0.tgz
+mv solr-9.3.0 solr-9
 ```
 
 Allow Solr to be accessed from other machines than localhost by opening `solr-9/bin/solr.in.sh` (or `solr-9/bin/solr.in.cmd` if using Windows) and changing the line:
