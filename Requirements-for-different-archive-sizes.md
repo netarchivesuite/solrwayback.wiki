@@ -15,8 +15,8 @@ Same as single collection, but consider freezing finished collections
 ## 50TB-1PB of WARCs
 As above, but automated logistics system, freezing of finished collections and highly recommended, focus on Solr sharding practical limitations
 
-## 2PB-5PB of WARCs
+## 2PB-10PB of WARCs
 If everything is to be searched in the same cloud, strong focus on freezing and minimizing of shard/collection count vs. single shard size maximum om ~1TB is needed
 
-## 5PB+ of WARCs
+## 10PB+ of WARCs
 Uncharted territory. Trivial to do by using multiple separate clouds, but hard if full corpus search is needed. Can be helped by compromising on indexed text size and features.
