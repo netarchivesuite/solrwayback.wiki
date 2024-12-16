@@ -9,6 +9,7 @@ This wiki site contains an overview of features available in SolrWayback. The fo
 * [Search by upload](#search-by-upload)
 * [Export](#export-to-warc-files)
 * [Alternative playback](#alternative-playback-engine)
+* [Memento API](#memento-api)
 
 ## Text Search 
 SolrWayback have many possibilities for discovery. One of these is free text search in all resources (HTML pages, PDFs, metadata for different media types, URLs, etc.).
@@ -94,3 +95,21 @@ SolrWayback can export search results in multiple ways.
 
 ## Alternative playback engine
 In SolrWayback it is possible to configure an alternative playback engine. This can be done to utilise the search and discovery capabilities of SolrWayback and another engine for playback such as OpenWayback or pywb.
+
+## Memento API
+SolrWayback supports the memento protocol. Mementos of a given URL can be found at timegates like this: `/solrwayback/services/memento/{date}/url`. Where the date can be left 
+out to retrieve the newest memento in the archive. Dates can be specified as wayback dates on the following format: `20170101120000` and also as shorter dates with only year and 
+month specified as an example: `201712`.
+
+The memento timemap API is also supported. The timemap API supports the following response formats: 
+* link
+* json
+* spec
+
+Link is the original format specified by [memento](http://mementoweb.org/guide/rfc/#Pattern6). While the result returned with type=json is on the JSON format used by PyWB 
+instances and archive.org. This format is a JSON array of arrays of content, which looks a lot like the response from a CDX index API call. When using the format `spec` a JSOn 
+response following the format specified by [memento](https://mementoweb.org/guide/timemap-json/) is returned.
+
+The timemap API can be queried at: `/solrwayback/services/memento/timemap/{type}/url`. The `link` and `spec` types supports paging of the result. If the result is paged, then 
+this functionality can be used with the following URL: `/solrwayback/services/memento/timemap/page/{type}/url`
+
