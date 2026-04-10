@@ -6,6 +6,7 @@ This documentation covers the REST API endpoints provided by the SolrWaybackReso
 SolrWayback has two different webservice endpoints.
 * /services   
 * /services/frontend   
+
 The /services endpoint the primary backend for playback,export data etc.
 
 The /services/frontend has most of the methods used by the VUE frontend for searching and tools used in the GUI.
