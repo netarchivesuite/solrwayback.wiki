@@ -1,10 +1,10 @@
 
 Service methods overviewer:
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| [Specific](#specific-service-method)  | Content Cell  |
-| Content Cell  | Content Cell  |
+| First Header  | Description | Example | Payload |
+| ------------- | ------------- |------------- |------------- |
+| [Specific](#specific-service-method)  | Description   | Example | payload  |
+
 
 
 
