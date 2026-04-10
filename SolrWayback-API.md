@@ -1,3 +1,5 @@
+# SolrWayback API with examples
+
 
 Service methods overviewer:
 
