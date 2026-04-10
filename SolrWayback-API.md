@@ -57,6 +57,7 @@ description with examples for that method.
 ### /warc/header/parsed
 Example url: https://solrwb-liveqa.kb.dk:4000/solrwayback/services/warc/header/?source_file_path=%2Fnetarkivet%2F038i%2Ffildir%2F518805-265-20260306053654496-00000-sb-prod-har-001.statsbiblioteket.dk.warc.gz&offset=301937
 Response:
+
 `
 WARC/1.0
 WARC-Type: response
