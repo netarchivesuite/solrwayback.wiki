@@ -20,7 +20,7 @@ description with examples for that method.
 
 | Method        | Description    | Example URL | Payload     |
 | ------------- | ------------- |------------- |------------- |
-| [/warc/header/parsed](#specific-service-method)  | Description   | Example | payload  |
+| [/warc/header/parsed](#specific-service-method)  | Load the WARC-header and HTTP header for a record  | services/warc/header/?source_file_path=/warcs/test.warc.gz&offset=301937| payload  |
 
 
 
