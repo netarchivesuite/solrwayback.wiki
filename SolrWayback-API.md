@@ -1,6 +1,8 @@
 ## SolrWayback API with examples
 
 ### Overview
+This documentation covers the REST API endpoints provided by the SolrWaybackResource SolrWaybackResourceWeb classes in the dk.kb.netarchivesuite.solrwayback.service package. The classes serves as a JAX-RS resource for interacting with archived web content, search results, exports, and related functionalities in the SolrWayback system.
+
 SolrWayback has two different webservice endpoints.
 * /services   
 * /services/frontend   
@@ -12,7 +14,7 @@ Methods under each endpoints will be listed in the two tables below. Clicking th
 description with examples for that method.
 
 
-| Method        | Description    | Example URL | Payload      |
+| Method        | Description    | Example URL | Payload     |
 | ------------- | ------------- |------------- |------------- |
 | [Specific](#specific-service-method)  | Description   | Example | payload  |
 
