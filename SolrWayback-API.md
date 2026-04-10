@@ -56,52 +56,34 @@ description with examples for that method.
 
 ### /warc/header/parsed
 Example url: https://solrwb-liveqa.kb.dk:4000/solrwayback/services/warc/header/?source_file_path=%2Fnetarkivet%2F038i%2Ffildir%2F518805-265-20260306053654496-00000-sb-prod-har-001.statsbiblioteket.dk.warc.gz&offset=301937
+
 Response:
+
 
 `
 WARC/1.0
-
 WARC-Type: response
-
 WARC-Target-URI: https://www.dr.dk/
-
 WARC-Date: 2026-03-06T05:36:55Z
-
 WARC-IP-Address: 2.23.172.130
-
 WARC-Payload-Digest: sha1:YMNFVNV7KZSLYQVLWUN2XK32FUFKRC6Q
-
 WARC-Record-ID: <urn:uuid:2dd9603a-3df5-4401-aec3-47847e34ba94>
-
 Content-Type: application/http; msgtype=response
-
 Content-Length: 1186938
 
 HTTP/1.1 200 OK
-
 Content-Type: text/html; charset=utf-8
-
 x-frame-options: SAMEORIGIN
-
 x-content-type-options: nosniff
-
 x-xxs-protection: 1; mode=block
-
 Content-Security-Policy: default-src 'self';script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;style-src 'self' 'unsafe-inline' https:;img-src 'self' data: https: android-webview-video-poster:;font-src 'self' data: https:;connect-src 'self' https: wss: blob: android-webview-video-poster:;manifest-src 'self' blob:;media-src 'self' data: https: blob:;object-src 'none';child-src 'self' https: data: blob:;form-action 'self' https:
 ETag: "149yn558f0hpdt7"
-
 Cache-Control: public, max-age=19
-
 Date: Fri, 06 Mar 2026 05:36:55 GMT
-
 Transfer-Encoding:  chunked
-
 Connection: close
-
 Connection: Transfer-Encoding
-
 x-dr-appname: HYDRA
-
 Strict-Transport-Security: max-age=31536000 ; preload
 `
 
