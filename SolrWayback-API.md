@@ -1,7 +1,7 @@
 
 Service methods overviewer:
 
-| First Header  | Description | Example | Payload |
+| Method  | Description | Example URL | Payload |
 | ------------- | ------------- |------------- |------------- |
 | [Specific](#specific-service-method)  | Description   | Example | payload  |
 
