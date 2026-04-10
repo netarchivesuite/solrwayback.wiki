@@ -20,7 +20,7 @@ description with examples for that method.
 
 | Method        | Description    | Example URL | Payload     |
 | ------------- | ------------- |------------- |------------- |
-| [Specific](#specific-service-method)  | Description   | Example | payload  |
+| [/warc/header/parsed](#specific-service-method)  | Description   | Example | payload  |
 
 
 
