@@ -1,6 +1,9 @@
 ## SolrWayback API with examples
 
-
+### Overview
+SolrWayback has two different webservice endpoints.
+* /services
+* /services/frontend
 
 
 Service methods overviewer:
@@ -39,7 +42,7 @@ Service methods overviewer:
 
 
 
-# Specific service method 
+## Specific service method 
 
 
 
