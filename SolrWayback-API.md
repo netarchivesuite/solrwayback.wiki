@@ -54,7 +54,7 @@ description with examples for that method.
 
 ## Specific service method 
 
-#/warc/header/parsed
+# /warc/header/parsed
 
 
 
