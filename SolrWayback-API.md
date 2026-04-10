@@ -12,9 +12,9 @@ SolrWayback has two different webservice endpoints. (here with default local Tom
 `
 
 
-The /services endpoint the primary backend for playback,export data etc.
+The */services* endpoint the primary backend for playback,export data etc.
 
-The /services/frontend has most of the methods used by the VUE frontend for searching and tools used in the GUI.
+The */services/frontend* has most of the methods used by the VUE frontend for searching and tools used in the GUI.
 
 Methods under each endpoints will be listed in the two tables below. Clicking the method will jump to a detailed 
 description with examples for that method.
