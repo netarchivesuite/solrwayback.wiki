@@ -7,6 +7,7 @@ SolrWayback has two different webservice endpoints. (here with default local Tom
 `
 * http://localhost:8080/solrwayback/services/
 * http://localhost:8080/solrwayback/services/frontend
+
 `
 
 The **/services** endpoint the primary backend for playback,export data etc.
