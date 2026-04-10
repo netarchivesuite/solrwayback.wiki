@@ -60,7 +60,7 @@ Example url: https://solrwb-liveqa.kb.dk:4000/solrwayback/services/warc/header/?
 Response:
 
 
-`
+```
 WARC/1.0
 WARC-Type: response
 WARC-Target-URI: https://www.dr.dk/
@@ -85,7 +85,7 @@ Connection: close
 Connection: Transfer-Encoding
 x-dr-appname: HYDRA
 Strict-Transport-Security: max-age=31536000 ; preload
-`
+```
 
 
 
