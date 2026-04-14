@@ -15,7 +15,7 @@ The **/services/frontend** has most of the methods used by the VUE frontend for 
 Methods under each endpoints will be listed in the two tables below. Clicking the method will jump to a detailed 
 description with examples for that method.
 
-### Service methods for  **/services/frontend** 
+### Service methods for  **/services** 
 
 | Method        | Description    |  Payload    |         
 | ------------- | ------------- |------------- |
@@ -27,7 +27,7 @@ description with examples for that method.
 
 
 
-
+### Service methods for  **/services/frontend** 
 
 
 
