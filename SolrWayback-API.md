@@ -30,6 +30,7 @@ description with examples for that method.
 |[/image/pagepreview](#image-pagepreview)| Generate a screenshot for a webpage | PNG |
 |[/export/fields](#export-fields)| Export fields from a query to CVS file | CSV/CVS.gz |
 |[/export/zip](#export-zip)| Export records from a query to a ZIP archive file.| ZIP multifile |
+|[//getContentType](#get-content-type)| Get content encoding for a record| String (UTF-8) etc.|
 
 
 
@@ -75,7 +76,7 @@ Strict-Transport-Security: max-age=31536000 ; preload
 ```
 
 ### Lenient playback
-Service path: /lenien/web
+Service path: /lenient/web
 
 Example url: 
 ```
@@ -178,6 +179,12 @@ Example url:
 https://solrwb-liveqa.kb.dk:4000/solrwayback/services/export/zip?query=cats AND dogs AND funny
 ```
 
+### Get content type
+ServicePath: /getContentType
+Example url:
+```
+http://localhost:8080/solrwayback/services/image/getEncoding?source_file_path=/warcs/test.warc.gz&offset=914346010
+```
 
 
 
