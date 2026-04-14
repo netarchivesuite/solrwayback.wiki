@@ -508,7 +508,7 @@ ServicePath: /services/frontend/graph/domain_result
 Example url:
 
 ```
-http://localhost:8080/solrwayback/services/frontend/graph/domain_result/?q=corona&start=0&startdate=2025-01-01&enddate=2027-01-01&scale=YEAR
+http://localhost:8080/solrwayback/services/frontend/graph/domain_result/?q=corona&start=0&startdate=2025-01-01&enddate=2026-01-01&scale=YEAR
 ```
 
 Example data:
@@ -518,7 +518,6 @@ State,altinget.dk,amtsavisen.dk,avisendanmark.dk,berlin-nyt.dk,berlingske.dk,bla
 
 2025-01-01,104,19,18,0,23,45,28,91,0,412,835,0,0,98,0,0,28,0,165,2972,104,0,116,0,0,0,23,63,0,125,0,20,0,46,90,435,0,0,34,18,40,80,34,0,2244,0,36,16
 2026-01-01,1965,0,0,2551,0,0,0,1927,4018,0,2912,2037,3234,1827,2170,57174,4104,5460,3373,0,2038,2886,0,9796,5329,6146,0,3670,1984,7950,2173,0,2280,0,8807,1944,2504,10393,0,0,0,0,0,2906,6096,3056,0,0
-2027-01-01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 ```
 
 
