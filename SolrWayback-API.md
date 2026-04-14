@@ -26,8 +26,7 @@ description with examples for that method.
 |[/downloadRaw](#download-raw)| Returns the binary payload | Original MIME type |
 |[/export/linkgraph](#export-linkgraph)| Export linkgraph for query | CSV (Gephi format) |
 |[/export/warc](#export-warc)| Export all records from a query to warc-file | warc/warc.gz |
-
-
+|[/export/warcExpanded](#export-warc-expanded)| Export all records from a query to warc-file include HTML page resources | warc/warc.gz |
 ## Examples
 
 ### Warc header
@@ -137,4 +136,14 @@ ServicePath: /export/warc
 Example url:
 ```
 https://localhost:8080/solrwayback/services/export/warc?query=cats AND dogs AND funny
+```
+
+
+### Export warc expanded
+
+ServicePath: /export/warcExpanded
+
+Example url:
+```
+https://localhost:8080/solrwayback/services/exportExpanded/warc?query=cats AND dogs AND funny
 ```
