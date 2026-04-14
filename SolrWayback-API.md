@@ -261,41 +261,41 @@ Example data:
 {
   "pageCrawlDate": 1765875568000,
   "pageUrl": "http://archive.org/",
-  "pagePreviewUrl": "https://solrwb-liveqa.kb.dk:4000/solrwayback/services/image/pagepreview?source_file_path=/netarkivet/011h/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=322936672&showToolbar=false",
+  "pagePreviewUrl": "http://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/warcs/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=322936672&showToolbar=false",
   "maximumTimeDifferenceBackward": "0 seconds",
   "maximumTimeDifferenceForward": "26 seconds",
   "resources": [
     {
       "url": "http://archive.org/offshoot_assets/favicon.ico",
-      "downloadUrl": "https://solrwb-liveqa.kb.dk:4000/solrwayback/services/downloadRaw?source_file_path=/netarkivet/011h/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=376702490",
+      "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=376702490",
       "contentType": "image",
       "crawlTime": 1765875584000,
       "timeDifference": "16 seconds"
     },
     {
       "url": "http://archive.org/offshoot_assets/index-Cemds5ne.js",
-      "downloadUrl": "https://solrwb-liveqa.kb.dk:4000/solrwayback/services/downloadRaw?source_file_path=/netarkivet/011h/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=412105525",
+      "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=412105525",
       "contentType": "other",
       "crawlTime": 1765875594000,
       "timeDifference": "26 seconds"
     },
     {
       "url": "http://archive.org/offshoot_assets/index.css",
-      "downloadUrl": "https://solrwb-liveqa.kb.dk:4000/solrwayback/services/downloadRaw?source_file_path=/netarkivet/011h/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=380788683",
+      "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=380788683",
       "contentType": "other",
       "crawlTime": 1765875587000,
       "timeDifference": "19 seconds"
     },
     {
       "url": "http://archive.org/offshoot_assets/vendor/@webcomponents/webcomponentsjs@2.6.0/webcomponents-loader.js",
-      "downloadUrl": "https://solrwb-liveqa.kb.dk:4000/solrwayback/services/downloadRaw?source_file_path=/netarkivet/011h/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=398874683",
+      "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=398874683",
       "contentType": "other",
       "crawlTime": 1765875592000,
       "timeDifference": "24 seconds"
     },
     {
       "url": "http://archive.org/offshoot_assets/vendor/lit/polyfill-support.js",
-      "downloadUrl": "https://solrwb-liveqa.kb.dk:4000/solrwayback/services/downloadRaw?source_file_path=/netarkivet/011h/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=390551573",
+      "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/fildir/510627-383-20251216085617774-00000-kb-prod-har-011.kb.dk.warc.gz&offset=390551573",
       "contentType": "other",
       "crawlTime": 1765875589000,
       "timeDifference": "21 seconds"
@@ -304,8 +304,7 @@ Example data:
   "notHarvested": [
     "http://analytics.archive.org/"
   ]
-}
-```
+}```
 
 
 ### Smurf text
