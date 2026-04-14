@@ -25,7 +25,7 @@ description with examples for that method.
 |[/image](#image)| Load image from warc file and scale (for thumbnail etc.)| PNG |
 |[/downloadRaw](#download-raw)| Returns the binary payload | Original MIME type |
 |[/export/linkgraph](#export-linkgraph)| Export linkgraph for query | CSV (Gephi format) |
-|[/export/warc](#export-warc)| Export all records from a query to a new WARC-file | warc or warc.gz |
+|[/export/warc](#export-warc)| Export all records from a query to warc-file | warc/warc.gz |
 
 
 ## Examples
@@ -128,4 +128,13 @@ Service path: /export/linkgraph
 Example url:
 ```
 http://localhost:8080/solrwayback/services/export/linkgraph?query=cats AND dogs
+```
+
+### Export warc
+
+ServicePath: /export/warc
+
+Example url:
+```
+https://localhost:8080/solrwayback/services/export/warc?query=cats AND dogs AND funny
 ```
