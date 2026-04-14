@@ -20,6 +20,7 @@ description with examples for that method.
 | Method        | Description    |  Payload    |         
 | ------------- | ------------- |------------- |
 |[/warc/header/](#/Warc-header)  | Load the WARC-header and HTTP header for a record  |  text  |
+|[/web/{path:.+}](#Playback)| Playback | Playback  |
 |[/lenient/web/{path:.+}](#lenient-playback)| Lenient playback (fuzzy match) | Playback  |
 |[/statistics/domain](#domain-statistics)|Various collection statistics for a domain|JSON |
 |[/image](#image)| Load image from warc file and scale (for thumbnail etc.)| PNG |
@@ -30,7 +31,7 @@ description with examples for that method.
 |[/image/pagepreview](#image-pagepreview)| Generate a screenshot for a webpage | PNG |
 |[/export/fields](#export-fields)| Export fields from a query to CVS file | CSV/CVS.gz |
 |[/export/zip](#export-zip)| Export records from a query to a ZIP archive file.| ZIP multifile |
-|[//getContentType](#get-content-type)| Get content encoding for a record| String (UTF-8) etc.|
+|[/getContentType](#get-content-type)| Get content encoding for a record| String (UTF-8) etc.|
 
 
 
@@ -74,6 +75,15 @@ Connection: Transfer-Encoding
 x-dr-appname: HYDRA
 Strict-Transport-Security: max-age=31536000 ; preload
 ```
+
+### Playback
+Service path: /web
+
+Example url: 
+```
+http://localhost:8080/service/web/20251029070506/https://archive.org/
+```
+
 
 ### Lenient playback
 Service path: /lenient/web
