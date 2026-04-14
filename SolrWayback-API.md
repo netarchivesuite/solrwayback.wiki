@@ -136,6 +136,7 @@ Example data:
 Service path: /services/image
 
 Example url:
+
 ```
 https://localhost:8080/solrwayback/services/image?source_file_path=/warcs/test.warc.gz&offset=914346010&height=200&width=200
 
@@ -152,6 +153,7 @@ http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/t
 Service path: /services/export/linkgraph
 
 Example url:
+
 ```
 http://localhost:8080/solrwayback/services/export/linkgraph?query=cats AND dogs
 ```
@@ -161,6 +163,7 @@ http://localhost:8080/solrwayback/services/export/linkgraph?query=cats AND dogs
 ServicePath: /services/export/warc
 
 Example url:
+
 ```
 http://localhost:8080/solrwayback/services/export/warc?query=cats AND dogs AND funny
 ```
@@ -179,6 +182,7 @@ https://localhost:8080/solrwayback/services/exportExpanded/warc?query=cats AND d
 ServicePath: /services/image/pagepreview
 
 Example url:
+
 ```
 http://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/warcs/test.warc.gz&offset=914346010
 ```
@@ -187,6 +191,7 @@ http://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/w
 ### Export fields
 ServicePath: /services/export/fields
 Example url:
+
 ```
 http://localhost:8080/solrwayback/services/export/fields?query=cats AND dogs AND funny&fields=id,index_time,author,description,keywords,description,license_url,content,content_encoding&flatten=false&format=csv&gzip=false
 
@@ -373,6 +378,7 @@ Example data:
 ServicePath: /services/frontend/smurf/tags
 
 Example url:
+
 ```
 http://localhost:8080/solrwayback/services/frontend/smurf/tags/?tag=table&startdate=1998-01-01&enddate=2027-01-01&scale=YEAR
 ```
