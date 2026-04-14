@@ -41,7 +41,9 @@ description with examples for that method.
 | ------------- | ------------- |------------- |
 |[/smurf/text](#smurf-text)  | Generate statistics for text frequenzy over time |  JSON  |
 |[/smurf/tags](#smurf-tags)  | Generate statistics for  HTML element frequenzy over time |  JSON  |
-|[/graph/domain_result](#Graph-domain-result)  | Generate bar-chart data with domains for query (  |  JSON  |
+|[/graph/domain_result](#graph-domain-result)  | Generate bar-chart data with domains for query   |  JSON  |
+|[/pagepreviews](#page-previews)  | Generate list of url that will generate screenshot images over time for a webpage  |  JSON  |
+
 
 
 graph/domain_result
@@ -519,6 +521,38 @@ State,altinget.dk,amtsavisen.dk,avisendanmark.dk,berlin-nyt.dk,berlingske.dk,bla
 2025-01-01,104,19,18,0,23,45,28,91,0,412,835,0,0,98,0,0,28,0,165,2972,104,0,116,0,0,0,23,63,0,125,0,20,0,46,90,435,0,0,34,18,40,80,34,0,2244,0,36,16
 2026-01-01,1965,0,0,2551,0,0,0,1927,4018,0,2912,2037,3234,1827,2170,57174,4104,5460,3373,0,2038,2886,0,9796,5329,6146,0,3670,1984,7950,2173,0,2280,0,8807,1944,2504,10393,0,0,0,0,0,2906,6096,3056,0,0
 ```
+
+
+
+
+### Page previws
+ServicePath: /services/frontend/pagepreviews
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/services/pagepreviews?year=2025&url=http://archive.org
+```
+
+Example data:
+```
+[
+  {
+    "pagePreviewUrl": "https://solrwb-stage.kb.dk:4000/solrwayback/services/image/pagepreview?source_file_path=/netarkivet/032j/fildir/477122-433-20250112163127988-00003-kb-prod-har-001.kb.dk.warc.gz&offset=54244848&showToolbar=false",
+    "crawlDate": 1736699654000,
+    "solrWaybackUrl": "https://solrwb-stage.kb.dk:4000/solrwayback/services/view?source_file_path=/netarkivet/032j/fildir/477122-433-20250112163127988-00003-kb-prod-har-001.kb.dk.warc.gz&offset=54244848"
+  },
+  {
+    "pagePreviewUrl": "https://solrwb-stage.kb.dk:4000/solrwayback/services/image/pagepreview?source_file_path=/netarkivet/026g/fildir/477258-433-20250114082212356-00005-kb-prod-har-014.kb.dk.warc.gz&offset=885072380&showToolbar=false",
+    "crawlDate": 1736849968000,
+    "solrWaybackUrl": "https://solrwb-stage.kb.dk:4000/solrwayback/services/view?source_file_path=/netarkivet/026g/fildir/477258-433-20250114082212356-00005-kb-prod-har-014.kb.dk.warc.gz&offset=885072380"
+  }
+]
+```
+
+
+
+
 
 
 
