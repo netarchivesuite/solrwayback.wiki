@@ -242,6 +242,7 @@ urn:pwid:netarkivet.dk:2025-12-16T08:59:49Z:part:http://archive.org/offshoot_ass
 ### Timestamps for page
 ServicePath: /services/timestampsforpage
 Example url:
+
 ```
 http://localhost:8080/solrwayback/services/timestampsforpage?source_file_path=/warcs/test.warc.gz&offset=914346010
 ```
@@ -300,6 +301,7 @@ Example data:
 
 ### Smurf text
 ServicePath: /services/frontend/smurf/text
+
 Example url:
 ```
 http://localhost:8080/solrwayback/services/frontend/smurf/text/?q=corona&startdate=2020-01-01&enddate=2027-01-01&scale=YEAR
@@ -369,6 +371,7 @@ Example data:
 
 ### Smurf tags
 ServicePath: /services/frontend/smurf/tags
+
 Example url:
 ```
 http://localhost:8080/solrwayback/services/frontend/smurf/tags/?tag=table&startdate=1998-01-01&enddate=2027-01-01&scale=YEAR
