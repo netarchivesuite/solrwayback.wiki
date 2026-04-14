@@ -44,7 +44,8 @@ description with examples for that method.
 |[/graph/domain_result](#graph-domain-result)  | Generate bar-chart data with domains for query   |  JSON  |
 |[/pagepreviewsyearinfo](#page-previews-year-info)  | Count number of harvests of a specific URL by year |  JSON  |
 |[/pagepreviews](#page-previews)  | Generate list of url that will generate screenshot images over time for a webpage  |  JSON  |
-|[/harvestDates](#harvest-dates)  | Genererate list of all crawl times fom a specific url (calendar) |  XML/JSON  |
+|[/harvestDates](#harvest-dates)  | Genererate list of all crawl times fom a specific url (calendar) |  JSON  |
+|[/images/search](#image-search)  | Search for images by query | JSON  |
 
 graph/domain_result
 ## Examples
@@ -526,7 +527,7 @@ Service path: /services/frontend/pagepreviews
 Example url:
 
 ```
-http://localhost:8080/solrwayback/services/frontend/services/pagepreviews?year=2025&url=http://archive.org
+http://localhost:8080/solrwayback/services/frontend/pagepreviews?year=2025&url=http://archive.org
 ```
 
 Example data:
@@ -551,7 +552,7 @@ Service path: /services/frontend/pagepreviewsyearinfo
 Example url:
 
 ```
-http://localhost:8080/solrwayback/services/frontend/services/pagepreviewsyearinfo?url=http://archive.org
+http://localhost:8080/solrwayback/services/frontend/pagepreviewsyearinfo?url=http://archive.org
 ```
 
 Example data:
@@ -575,7 +576,7 @@ Service path: /services/frontend/harvestDates
 Example url:
 
 ```
-http://localhost:8080/solrwayback/services/frontend/services/pagepreviewsyearinfo?url=http://archive.org
+http://localhost:8080/solrwayback/services/frontend/pagepreviewsyearinfo?url=http://archive.org
 ```
 
 Example data:
@@ -594,6 +595,43 @@ Example data:
  }
 }
 ```
+
+### Images search
+Service path: /services/images/search
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/images/search/?query=corona
+```
+
+Example data:
+```
+[
+  {
+    "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/fildir/kb-btrix-prod-vinter-ol-2026-parasport-dk-manual-20260302102211-815543d3-e92-20260302111950441-11.warc.gz&offset=39252591",
+    "imageUrl": "http://localhost:8080/solrwayback/services/image?source_file_path=/warcs/fildir/kb-btrix-prod-vinter-ol-2026-parasport-dk-manual-20260302102211-815543d3-e92-20260302111950441-11.warc.gz&offset=39252591",
+    "hash": "sha1:KG7CT5QBCKFR6UNZC7C72EJDDVTOYCYF",
+    "urlNorm": "http://dif.dk/media/ijkhwk1k/20200316-corona-smitte-1052-1.jpg?width=320&height=312&format=jpg&quality=90&v=1d7a327d9c46da0",
+    "latitude": null,
+    "longitude": null,
+    "resourceName": null,
+    "lastModified": 0
+  },
+  {
+    "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/fildir/kb-btrix-prod-vinter-ol-2026-parasport-dk-manual-20260302102211-815543d3-e92-20260302111950441-11.warc.gz&offset=39233381",
+    "imageUrl": "http://localhost:8080/solrwayback/services/image?source_file_path=/warcs/fildir/kb-btrix-prod-vinter-ol-2026-parasport-dk-manual-20260302102211-815543d3-e92-20260302111950441-11.warc.gz&offset=39233381",
+    "hash": "sha1:5GHGTNL4CSGM2M3CVGL7LSBFRYPSIRZU",
+    "urlNorm": "http://dif.dk/media/ijkhwk1k/20200316-corona-smitte-1052-1.jpg?width=160&height=156&format=jpg&quality=90&v=1d7a327d9c46da0",
+    "latitude": null,
+    "longitude": null,
+    "resourceName": null,
+    "lastModified": 0
+  }
+
+]
+```
+
 
 
 
