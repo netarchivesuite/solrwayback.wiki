@@ -44,7 +44,7 @@ description with examples for that method.
 |[/graph/domain_result](#graph-domain-result)  | Generate bar-chart data with domains for query   |  JSON  |
 |[/pagepreviewsyearinfo](#page-previews-year-info)  | Count number of harvests of a specific URL by year |  JSON  |
 |[/pagepreviews](#page-previews)  | Generate list of url that will generate screenshot images over time for a webpage  |  JSON  |
-
+|[/harvestDates](#harvest-dates)  | Genererate list of all crawl times fom a specific url (calendar) |  JSON  |
 
 graph/domain_result
 ## Examples
@@ -545,7 +545,6 @@ Example data:
 ]
 ```
 
-
 ### Page previews year info
 Service path: /services/frontend/pagepreviewsyearinfo
 
@@ -568,5 +567,34 @@ Example data:
   }
 ]  
 ```
+
+
+### Harvest dates
+Service path: /services/frontend/harvestDates
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/services/pagepreviewsyearinfo?url=http://archive.org
+```
+
+Example data:
+```
+{
+"harvestDates": {
+  "dates": [
+     "1119362042000",
+     "1120315527000",
+     "1120961083000",
+     "1121469749000",
+     "1122101346000" 
+  ],
+  "numberOfHarvests": "5",
+  "url": "http://archive.org"
+ }
+}
+```
+
+
 
 
