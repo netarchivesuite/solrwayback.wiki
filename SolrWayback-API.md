@@ -46,6 +46,9 @@ description with examples for that method.
 |[/pagepreviews](#page-previews)  | Generate list of url that will generate screenshot images over time for a webpage  |  JSON  |
 |[/harvestDates](#harvest-dates)  | Genererate list of all crawl times fom a specific url (calendar) |  JSON  |
 |[/images/search](#images-search)  | Search for images by query | JSON  |
+|[/images/search/location](#images-search-location)  | Search for images by lattitude ,longitude and radius (exit metadata) | JSON  |
+
+
 
 graph/domain_result
 ## Examples
