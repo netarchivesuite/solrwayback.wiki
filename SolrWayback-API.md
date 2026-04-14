@@ -27,6 +27,9 @@ description with examples for that method.
 |[/export/linkgraph](#export-linkgraph)| Export linkgraph for query | CSV (Gephi format) |
 |[/export/warc](#export-warc)| Export all records from a query to warc-file | warc/warc.gz |
 |[/export/warcExpanded](#export-warc-expanded)| Export all records from a query to warc-file include HTML page resources | warc/warc.gz |
+|[/image/pagepreview](#image-pagepreview)| Generate a screenshot for a webpage | PNG |
+
+
 ## Examples
 
 ### Warc header
@@ -147,3 +150,14 @@ Example url:
 ```
 https://localhost:8080/solrwayback/services/exportExpanded/warc?query=cats AND dogs AND funny
 ```
+
+### Image Pagepreview
+ServicePath: /image/pagepreview
+
+Example url:
+```
+https://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/warcs/test.warc.gz&offset=914346010
+```
+
+
+
