@@ -69,7 +69,8 @@ Strict-Transport-Security: max-age=31536000 ; preload
 ### Lenient playback
 Service path: /lenien/web
 Example url: 
-```http://localhost:8080/services/lenient/web/20251029070506/https://archive.org/
+```
+http://localhost:8080/services/lenient/web/20251029070506/https://archive.org/
 ```
 
 
@@ -78,6 +79,7 @@ Example url:
 ```
  http://localhost:8080/solrwayback/services/statistics/domain/?domain=archive.org&startdate=2010-01-01&enddate=2011-01-01&scale=YEAR
 ```
+
 ```
 [
   {
