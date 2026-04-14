@@ -17,12 +17,12 @@ description with examples for that method.
 
 ### Service methods for  **/services/frontend** 
 
-| Method        | Description    |  Payload     |
-| ------------- | ------------- |------------- |------------- |
+| Method        | Description    |  Payload    |         
+| ------------- | ------------- |------------- |
 | [/warc/header/parsed](#/warc/header/parsed)  | Load the WARC-header and HTTP header for a record  |  text  |
 |[/lenient/web/{path:.+}](#/lenien/web)| Lenient playback (fuzzy match) | Playback  |
-|||||
-|||||
+|a|a|a|
+|a|a|a|
 
 
 
