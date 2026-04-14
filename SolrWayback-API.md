@@ -32,7 +32,7 @@ description with examples for that method.
 |[/export/fields](#export-fields)| Export fields from a query to CVS file | CSV/CVS.gz |
 |[/export/zip](#export-zip)| Export records from a query to a ZIP archive file.| ZIP multifile |
 |[/getContentType](#get-content-type)| Get content encoding for a record| String (UTF-8) etc.|
-|[/generatepwid](#Generate-PWID| Generate PWID for a single record | String|
+|[/generatepwid](#Generate-pwid| Generate PWID for a single record | String|
 
 
 ## Examples
