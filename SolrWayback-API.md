@@ -42,7 +42,8 @@ description with examples for that method.
 ## Examples
 
 ### Warc header
-Serive path: services/warc-header
+Service path: services/warc-header
+
 Example url: 
 ```
 http://localhost:8080/solrwayback/services/warc/header/?source_file_path=/warcs/test.warc.gz&offset=301937
@@ -80,12 +81,16 @@ Strict-Transport-Security: max-age=31536000 ; preload
 ```
 
 ### /lenient/web/{path:.+}
-Example url: http://localhost:8080/services/lenient/web/20251029070506/https://archive.org/
-
+Example url: 
+```http://localhost:8080/services/lenient/web/20251029070506/https://archive.org/
+```
 
 
 ### Domain statistics
-Example url: http://localhost:8080/solrwayback/services/statistics/domain/?domain=archive.org&startdate=2010-01-01&enddate=2011-01-01&scale=YEAR
+Example url:
+```
+ http://localhost:8080/solrwayback/services/statistics/domain/?domain=archive.org&startdate=2010-01-01&enddate=2011-01-01&scale=YEAR
+```
 ```
 [
   {
