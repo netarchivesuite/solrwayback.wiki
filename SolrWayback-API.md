@@ -82,7 +82,7 @@ Example url:http://localhost:8080/services/lenient/web/20251029070506/https://ar
 
 
 
-### domain_statistics
+### Domain statistics
 
 
 
