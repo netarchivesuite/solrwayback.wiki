@@ -33,7 +33,7 @@ description with examples for that method.
 |[/export/zip](#export-zip)| Export records from a query to a ZIP archive file.| ZIP multifile |
 |[/getContentType](#get-content-type)| Get content encoding for a record| String (UTF-8) etc.|
 |[/generatepwid](#Generate-pwid) | Generate PWID for a single record | String|
-|[//timestampsforpage](#timestamps-for-page) | Find nearst crawl time for all resources on a HTML page used on playback | JSON |
+|[/timestampsforpage](#timestamps-for-page) | Find nearest crawl time for all resources on a HTML page used on playback | JSON |
 
 ## Examples
 
