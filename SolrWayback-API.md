@@ -22,7 +22,7 @@ description with examples for that method.
 | [/warc/header/](#/Warc-header)  | Load the WARC-header and HTTP header for a record  |  text  |
 |[/lenient/web/{path:.+}](#lenient-playback)| Lenient playback (fuzzy match) | Playback  |
 |[/statistics/domain](#domain-statistics)|Various collection statistics for a domain|JSON |
-|[/image](#image)| Load image from warc file and scale (thumbnail etc.)| PNG |
+|[/image](#image)| Load image from warc file and scale (for thumbnail etc.)| PNG |
 
 
 ## Examples
