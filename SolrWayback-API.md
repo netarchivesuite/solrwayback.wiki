@@ -525,7 +525,7 @@ State,altinget.dk,amtsavisen.dk,avisendanmark.dk,berlin-nyt.dk,berlingske.dk,bla
 
 
 
-### Page previws
+### Page previews
 ServicePath: /services/frontend/pagepreviews
 
 Example url:
