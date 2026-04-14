@@ -40,7 +40,7 @@ description with examples for that method.
 | Method        | Description    |  Payload    |         
 | ------------- | ------------- |------------- |
 |[/smurf/text](#smurf-text)  | Generate statistics for text frequenzy over time |  JSON  |
-
+|[/smurf/tags](#smurf-tags)  | Generate statistics for  HTML element frequenzy over time |  JSON  |
 
 
 
@@ -364,6 +364,61 @@ Example data:
 }
 ```
 
+
+
+
+### Smurf tags
+ServicePath: /services/frontend/smurf/tags
+Example url:
+```
+http://localhost:8080/solrwayback/services/frontend/smurf/tags/?tag=table&startdate=1998-01-01&enddate=2027-01-01&scale=YEAR
+```
+
+Example data:
+```
+{
+  "countPercent": [
+    67.54573643,
+    65.71033729999999,
+    63.189676490000004,
+    70.62155541,
+    72.7186205,
+    100
+  ],
+  "countsTotal": [
+    {
+      "date": "2000-01-01",
+      "count": 4059005,
+      "total": 6009269
+    },
+    {
+      "date": "2001-01-01",
+      "count": 12944303,
+      "total": 19699036
+    },
+    {
+      "date": "2002-01-01",
+      "count": 24156456,
+      "total": 38228485
+    },
+    {
+      "date": "2003-01-01",
+      "count": 45481942,
+      "total": 64402351
+    },
+    {
+      "date": "2004-01-01",
+      "count": 60219083,
+      "total": 82811091
+    },
+    {
+      "date": "2005-01-01",
+      "count": 85,
+      "total": 85
+    }
+  ],
+  "emptyResult": false
+}```
 
 
 
