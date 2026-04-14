@@ -45,7 +45,7 @@ description with examples for that method.
 |[/pagepreviewsyearinfo](#page-previews-year-info)  | Count number of harvests of a specific URL by year |  JSON  |
 |[/pagepreviews](#page-previews)  | Generate list of url that will generate screenshot images over time for a webpage  |  JSON  |
 |[/harvestDates](#harvest-dates)  | Genererate list of all crawl times fom a specific url (calendar) |  JSON  |
-|[/images/search](#image-search)  | Search for images by query | JSON  |
+|[/images/search](#images-search)  | Search for images by query | JSON  |
 
 graph/domain_result
 ## Examples
@@ -595,7 +595,7 @@ Example data:
 }
 ```
 
-### Image search
+### Images search
 Service path: /services/images/search
 
 Example url:
