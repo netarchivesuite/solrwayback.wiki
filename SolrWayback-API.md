@@ -29,6 +29,7 @@ description with examples for that method.
 |[/export/warcExpanded](#export-warc-expanded)| Export all records from a query to warc-file include HTML page resources | warc/warc.gz |
 |[/image/pagepreview](#image-pagepreview)| Generate a screenshot for a webpage | PNG |
 |[/export/fields](#export-fields)| Export fields from a query to CVS file | CSV/CVS.gz |
+|[/export/zip](#export-zip)| Export records from a query to a ZIP archive file.| ZIP multifile |
 
 
 
@@ -140,7 +141,7 @@ ServicePath: /export/warc
 
 Example url:
 ```
-https://localhost:8080/solrwayback/services/export/warc?query=cats AND dogs AND funny
+http://localhost:8080/solrwayback/services/export/warc?query=cats AND dogs AND funny
 ```
 
 
@@ -158,7 +159,7 @@ ServicePath: /image/pagepreview
 
 Example url:
 ```
-https://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/warcs/test.warc.gz&offset=914346010
+http://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/warcs/test.warc.gz&offset=914346010
 ```
 
 
@@ -166,8 +167,15 @@ https://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/
 ServicePath: /export/fields
 Example url:
 ```
-https://solrwb-liveqa.kb.dk:4000/solrwayback/services/export/fields?query=cats AND dogs AND funny&fields=id,index_time,author,description,keywords,description,license_url,content,content_encoding&flatten=false&format=csv&gzip=false
+http://localhost:8080/solrwayback/services/export/fields?query=cats AND dogs AND funny&fields=id,index_time,author,description,keywords,description,license_url,content,content_encoding&flatten=false&format=csv&gzip=false
 
+```
+
+### Export zip
+ServicePath: /export/zip
+Example url:
+```
+https://solrwb-liveqa.kb.dk:4000/solrwayback/services/export/zip?query=cats AND dogs AND funny
 ```
 
 
