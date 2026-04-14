@@ -635,7 +635,7 @@ Example data:
 ]
 ```
 
-### Images search llocation
+### Images search location
 Service path: /services/images/search/location
 
 Example url:
