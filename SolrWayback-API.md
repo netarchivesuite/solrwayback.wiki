@@ -628,12 +628,48 @@ Example data:
     "urlNorm": "http://dif.dk/media/ijkhwk1k/20200316-corona-smitte-1052-1.jpg?width=160&height=156&format=jpg&quality=90&v=1d7a327d9c46da0",
     "latitude": null,
     "longitude": null,
-    "resourceName": null,
+    "resourceName": null,#images-search-location
     "lastModified": 0
   }
 
 ]
 ```
+
+### Images search llocation
+Service path: /services/images/search/location
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/images/search/?query=*:*&latitude=56.17&longitude=10.20&d=50
+```
+
+Example data:
+```
+[
+  {
+    "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/fildir/516151-450-20260223134954229-00047-kb-prod-har-014.kb.dk.warc.gz&offset=482452250",
+    "imageUrl": "http://localhost:8080/solrwayback/services/image?source_file_path=/warcs/fildir/516151-450-20260223134954229-00047-kb-prod-har-014.kb.dk.warc.gz&offset=482452250",
+    "hash": "sha1:FEPFF7YRAK6XWQLEWCZIQUCQHN46WJRP",
+    "urlNorm": "http://gymnasieskolen.dk/wp-content/uploads/2025/04/test.jpg",
+    "latitude": 56.170474999999996,
+    "longitude": 10.201130555555554,
+    "resourceName": "test.jpg",
+    "lastModified": 1743673813000
+  },
+  {
+    "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/fildir/520290-246-20260323092710609-00001-sb-prod-har-004.statsbiblioteket.dk.warc.gz&offset=845954495",
+    "imageUrl": "http://localhost:8080/solrwayback/services/image?source_file_path=/warcs/fildir/520290-246-20260323092710609-00001-sb-prod-har-004.statsbiblioteket.dk.warc.gz&offset=845954495",
+    "hash": "sha1:2SJYIDZXBIWD3S5EEENVGCV3MBUCU3QK",
+    "urlNorm": "http://via.ritzau.dk/files/13561235/14846879/359027/da",
+    "latitude": 56.17070277777778,
+    "longitude": 10.199791666666666,
+    "resourceName": "da",
+    "lastModified": 1774125179000
+  }
+]
+```
+
 
 
 
