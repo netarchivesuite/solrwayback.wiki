@@ -39,7 +39,7 @@ description with examples for that method.
 
 | Method        | Description    |  Payload    |         
 | ------------- | ------------- |------------- |
-|[/smurf/text](#/smurf-text)  | Generate statistics for text frequenzy over time |  JSON  |
+|[/smurf/text](#smurf-text)  | Generate statistics for text frequenzy over time |  JSON  |
 
 
 
@@ -300,7 +300,7 @@ Example data:
 
 
 
-### Timestamps for page
+### Smurf text
 ServicePath: /services/frontend/smurf/text
 Example url:
 ```
