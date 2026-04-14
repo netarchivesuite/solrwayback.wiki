@@ -104,9 +104,7 @@ Example url:
 
 ### Image
 
-
-
-
+Service path: /services/image
 
 
 Example url:
