@@ -298,63 +298,61 @@ Example data:
 ```
 
 
-
-
 ### Smurf text
 ServicePath: /services/frontend/smurf/text
 Example url:
 ```
-http://localhost:8080/solrwayback/services/frontend/smurf/text/?q=corona1&startdate=2020-01-01&enddate=2027-01-01&scale=YEAR
+http://localhost:8080/solrwayback/services/frontend/smurf/text/?q=corona&startdate=2020-01-01&enddate=2027-01-01&scale=YEAR
 ```
 
 Example data:
 ```
 {
   "countPercent": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0.0015645899999999998,
-    0.00042107,
+    3.8101440299999996,
+    3.4419411400000004,
+    1.6268630199999998,
+    0.98650153,
+    0.69178421,
+    0.5094841999999999,
+    0.44807909999999995,
     0
   ],
   "countsTotal": [
     {
       "date": "2020-01-01",
-      "count": 0,
-      "total": 0
+      "count": 60463029,
+      "total": 1586896150
     },
     {
       "date": "2021-01-01",
-      "count": 0,
-      "total": 0
+      "count": 48756132,
+      "total": 1416530092
     },
     {
       "date": "2022-01-01",
-      "count": 0,
-      "total": 0
+      "count": 37941803,
+      "total": 2332206374
     },
     {
       "date": "2023-01-01",
-      "count": 0,
-      "total": 0
+      "count": 23314403,
+      "total": 2363341806
     },
     {
       "date": "2024-01-01",
-      "count": 0,
-      "total": 0
+      "count": 15475230,
+      "total": 2237002505
     },
     {
       "date": "2025-01-01",
-      "count": 6,
-      "total": 383486
+      "count": 10450815,
+      "total": 2051253979
     },
     {
       "date": "2026-01-01",
-      "count": 112,
-      "total": 26598911
+      "count": 1463077,
+      "total": 326522033
     },
     {
       "date": "2027-01-01",
