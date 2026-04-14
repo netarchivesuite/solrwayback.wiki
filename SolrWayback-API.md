@@ -140,7 +140,7 @@ http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/t
 ```
 ### Export linkgraph
 
-Service path: /export/linkgraph
+Service path: /services/export/linkgraph
 
 Example url:
 ```
@@ -149,7 +149,7 @@ http://localhost:8080/solrwayback/services/export/linkgraph?query=cats AND dogs
 
 ### Export warc
 
-ServicePath: /export/warc
+ServicePath: /services/export/warc
 
 Example url:
 ```
@@ -159,7 +159,7 @@ http://localhost:8080/solrwayback/services/export/warc?query=cats AND dogs AND f
 
 ### Export warc expanded
 
-ServicePath: /export/warcExpanded
+ServicePath: /services/export/warcExpanded
 
 Example url:
 ```
@@ -167,7 +167,7 @@ https://localhost:8080/solrwayback/services/exportExpanded/warc?query=cats AND d
 ```
 
 ### Image Pagepreview
-ServicePath: /image/pagepreview
+ServicePath: /services/image/pagepreview
 
 Example url:
 ```
@@ -176,7 +176,7 @@ http://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/w
 
 
 ### Export fields
-ServicePath: /export/fields
+ServicePath: /services/export/fields
 Example url:
 ```
 http://localhost:8080/solrwayback/services/export/fields?query=cats AND dogs AND funny&fields=id,index_time,author,description,keywords,description,license_url,content,content_encoding&flatten=false&format=csv&gzip=false
@@ -184,14 +184,14 @@ http://localhost:8080/solrwayback/services/export/fields?query=cats AND dogs AND
 ```
 
 ### Export zip
-ServicePath: /export/zip
+ServicePath: /services/export/zip
 Example url:
 ```
 https://solrwb-liveqa.kb.dk:4000/solrwayback/services/export/zip?query=cats AND dogs AND funny
 ```
 
 ### Get content type
-ServicePath: /getContentType
+ServicePath: /services/getContentType
 Example url:
 ```
 http://localhost:8080/solrwayback/services/getEncoding?source_file_path=/warcs/test.warc.gz&offset=914346010
@@ -199,7 +199,7 @@ http://localhost:8080/solrwayback/services/getEncoding?source_file_path=/warcs/t
 
 
 ### Generate PWID
-ServicePath: /generatepwid
+ServicePath: /services/generatepwid
 Example url:
 ```
 http://localhost:8080/solrwayback/services/getEncoding?source_file_path=/warcs/test.warc.gz&offset=914346010
@@ -231,7 +231,7 @@ urn:pwid:netarkivet.dk:2025-12-16T08:59:49Z:part:http://archive.org/offshoot_ass
 
 
 ### Timestamps for page
-ServicePath: /timestampsforpage
+ServicePath: /services/timestampsforpage
 Example url:
 ```
 http://localhost:8080/solrwayback/services/timestampsforpage?source_file_path=/warcs/test.warc.gz&offset=914346010
