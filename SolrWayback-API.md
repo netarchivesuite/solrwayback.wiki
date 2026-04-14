@@ -17,16 +17,17 @@ description with examples for that method.
 
 ### Service methods for  **/services/frontend** 
 
-| Method        | Description    | Example URL | Payload     |
+| Method        | Description    |  Payload     |
 | ------------- | ------------- |------------- |------------- |
-| [/warc/header/parsed](#/warc/header/parsed)  | Load the WARC-header and HTTP header for a record  | services/warc/header/?source_file_path=/warcs/test.warc.gz&offset=301937| text  |
-|[/lenient/web/{path:.+}](#/lenien/web)| Playback lenient|http://localhost:8080/solrwayback/services/web/20251029070506/https://archive.org/| Playback  |
+| [/warc/header/parsed](#/warc/header/parsed)  | Load the WARC-header and HTTP header for a record  |  text  |
+|[/lenient/web/{path:.+}](#/lenien/web)| Lenient playback (fuzzy match) | Playback  |
 |||||
 |||||
 
- /lenient/web/{path:.+}
 
 
+ services/warc/header/?source_file_path=/warcs/test.warc.gz&offset=301937
+/lenient/web/20251029070506/https://archive.org/
 
 
 
