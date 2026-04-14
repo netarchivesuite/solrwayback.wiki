@@ -23,9 +23,8 @@ description with examples for that method.
 |[/lenient/web/{path:.+}](#lenient-playback)| Lenient playback (fuzzy match) | Playback  |
 |[/statistics/domain](#domain-statistics)|Various collection statistics for a domain|JSON |
 |[/image](#image)| Load image from warc file and scale (for thumbnail etc.)| PNG 
-|[//downloadRaw](#download-raw)| Returns the binary payload | Original MIME type |
-
-
+|[/downloadRaw](#download-raw)| Returns the binary payload | Original MIME type |
+|[//export/linkgraph](#export-linkgraph)| Export linkgraph for query | CSV (Gephi format) |
 
 ## Examples
 
@@ -108,7 +107,6 @@ Example url:
 
 Service path: /services/image
 
-
 Example url:
 ```
 https://localhost:8080/solrwayback/services/image?source_file_path=/warcs/test.warc.gz&offset=914346010&height=200&width=200
@@ -119,7 +117,12 @@ Service path: /services/downloadRaw
 
 Example url:
 ```
-https://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/test.warc.gz&offset=914346010
+http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/test.warc.gz&offset=914346010
 ```
+### Export linkgraph
 
-
+Service path: /export/linkgraph
+Example url:
+```
+http://localhost:8080/solrwayback/services/export/linkgraph?query=cats AND dogs
+```
