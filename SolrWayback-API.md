@@ -163,7 +163,7 @@ http://localhost:8080/solrwayback/services/export/linkgraph?query=cats AND dogs
 
 ### Export warc
 
-ServicePath: /services/export/warc
+Service path: /services/export/warc
 
 Example url:
 
@@ -174,7 +174,7 @@ http://localhost:8080/solrwayback/services/export/warc?query=cats AND dogs AND f
 
 ### Export warc expanded
 
-ServicePath: /services/export/warcExpanded
+Service path: /services/export/warcExpanded
 
 Example url:
 ```
@@ -192,7 +192,7 @@ http://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/w
 
 
 ### Export fields
-ServicePath: /services/export/fields
+Service path: /services/export/fields
 Example url:
 
 ```
@@ -216,7 +216,7 @@ http://localhost:8080/solrwayback/services/getEncoding?source_file_path=/warcs/t
 
 
 ### Generate PWID
-ServicePath: /services/generatepwid
+Service path: /services/generatepwid
 Example url:
 ```
 http://localhost:8080/solrwayback/services/getEncoding?source_file_path=/warcs/test.warc.gz&offset=914346010
@@ -248,7 +248,7 @@ urn:pwid:netarkivet.dk:2025-12-16T08:59:49Z:part:http://archive.org/offshoot_ass
 
 
 ### Timestamps for page
-ServicePath: /services/timestampsforpage
+Service path: /services/timestampsforpage
 Example url:
 
 ```
@@ -308,7 +308,7 @@ Example data:
 
 
 ### Smurf text
-ServicePath: /services/frontend/smurf/text
+Service path: /services/frontend/smurf/text
 
 Example url:
 ```
@@ -375,10 +375,8 @@ Example data:
 ```
 
 
-
-
 ### Smurf tags
-ServicePath: /services/frontend/smurf/tags
+Service path: /services/frontend/smurf/tags
 
 Example url:
 
@@ -435,7 +433,7 @@ Example data:
 
 
 ### Smurf text
-ServicePath: /services/frontend/smurf/text
+Service path: /services/frontend/smurf/text
 
 Example url:
 ```
@@ -505,7 +503,7 @@ Example data:
 
 
 ### Graph domain result
-ServicePath: /services/frontend/graph/domain_result
+Service path: /services/frontend/graph/domain_result
 
 Example url:
 
@@ -526,7 +524,7 @@ State,altinget.dk,amtsavisen.dk,avisendanmark.dk,berlin-nyt.dk,berlingske.dk,bla
 
 
 ### Page previews
-ServicePath: /services/frontend/pagepreviews
+Service path: /services/frontend/pagepreviews
 
 Example url:
 
@@ -549,15 +547,4 @@ Example data:
   }
 ]
 ```
-
-
-
-
-
-
-
-
-
-
-
 
