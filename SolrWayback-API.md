@@ -44,7 +44,7 @@ description with examples for that method.
 |[/graph/domain_result](#graph-domain-result)  | Generate bar-chart data with domains for query   |  JSON  |
 |[/pagepreviewsyearinfo](#page-previews-year-info)  | Count number of harvests of a specific URL by year |  JSON  |
 |[/pagepreviews](#page-previews)  | Generate list of url that will generate screenshot images over time for a webpage  |  JSON  |
-|[/harvestDates](#harvest-dates)  | Genererate list of all crawl times fom a specific url (calendar) |  JSON  |
+|[/harvestDates](#harvest-dates)  | Genererate list of all crawl times fom a specific url (calendar) |  XML/JSON  |
 
 graph/domain_result
 ## Examples
