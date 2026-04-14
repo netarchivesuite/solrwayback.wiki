@@ -32,7 +32,7 @@ description with examples for that method.
 |[/export/fields](#export-fields)| Export fields from a query to CVS file | CSV/CVS.gz |
 |[/export/zip](#export-zip)| Export records from a query to a ZIP archive file.| ZIP multifile |
 |[/getContentType](#get-content-type)| Get content encoding for a record| String (UTF-8) etc.|
-
+|[/generatepwid](#Generate-PWID| Generate PWID for a single record | String|
 
 
 ## Examples
@@ -100,6 +100,7 @@ Example url:
  http://localhost:8080/solrwayback/services/statistics/domain/?domain=archive.org&startdate=2010-01-01&enddate=2011-01-01&scale=YEAR
 ```
 
+Example data:
 ```
 [
   {
@@ -194,6 +195,37 @@ ServicePath: /getContentType
 Example url:
 ```
 http://localhost:8080/solrwayback/services/image/getEncoding?source_file_path=/warcs/test.warc.gz&offset=914346010
+```
+
+
+### Generate PWID
+ServicePath: /generatepwid
+Example url:
+```
+http://localhost:8080/solrwayback/services/image/getEncoding?source_file_path=/warcs/test.warc.gz&offset=914346010
+```
+
+Example data:
+```
+<part>
+urn:pwid:netarkivet.dk:2025-12-16T08:59:28Z:part:http://archive.org/
+</part>
+<part>
+urn:pwid:netarkivet.dk:2025-12-16T08:59:44Z:part:http://archive.org/offshoot_assets/favicon.ico
+</part>
+<part>
+urn:pwid:netarkivet.dk:2025-12-16T08:59:54Z:part:http://archive.org/offshoot_assets/index-Cemds5ne.js
+</part>
+<part>
+urn:pwid:netarkivet.dk:2025-12-16T08:59:47Z:part:http://archive.org/offshoot_assets/index.css
+</part>
+<part>
+urn:pwid:netarkivet.dk:2025-12-16T08:59:52Z:part:http://archive.org/offshoot_assets/vendor/@webcomponents/webcomponentsjs@2.6.0/webcomponents-loader.js
+</part>
+<part>
+urn:pwid:netarkivet.dk:2025-12-16T08:59:49Z:part:http://archive.org/offshoot_assets/vendor/lit/polyfill-support.js
+</part>
+
 ```
 
 
