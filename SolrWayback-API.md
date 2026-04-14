@@ -42,7 +42,7 @@ description with examples for that method.
 |[/smurf/text](#smurf-text)  | Generate statistics for text frequenzy over time |  JSON  |
 |[/smurf/tags](#smurf-tags)  | Generate statistics for  HTML element frequenzy over time |  JSON  |
 |[/graph/domain_result](#graph-domain-result)  | Generate bar-chart data with domains for query   |  JSON  |
-|[/pagepreviewsyearinfo](#page-preview-year-info)  | Count harvest of a specific URL by year |  JSON  |
+|[/pagepreviewsyearinfo](#page-previews-year-info)  | Count harvest of a specific URL by year |  JSON  |
 |[/pagepreviews](#page-previews)  | Generate list of url that will generate screenshot images over time for a webpage  |  JSON  |
 
 
