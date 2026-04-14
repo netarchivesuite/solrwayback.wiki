@@ -35,6 +35,15 @@ description with examples for that method.
 |[/generatepwid](#Generate-pwid) | Generate PWID for a single record | String|
 |[/timestampsforpage](#timestamps-for-page) | Find nearest crawl time for all resources on a HTML page used on playback | JSON |
 
+### Service methods for  **/services/frontend** 
+
+| Method        | Description    |  Payload    |         
+| ------------- | ------------- |------------- |
+|[/smurf/text](#/smurf-text)  | Generate statistics for text frequenzy over time |  JSON  |
+
+
+
+
 ## Examples
 
 ### Warc header
@@ -287,6 +296,76 @@ Example data:
   ]
 }
 ```
+
+
+
+
+### Timestamps for page
+ServicePath: /services/frontend/smurf/text
+Example url:
+```
+http://localhost:8080/solrwayback/services/frontend/smurf/text/?q=corona1&startdate=2020-01-01&enddate=2027-01-01&scale=YEAR
+```
+
+Example data:
+```
+{
+  "countPercent": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.0015645899999999998,
+    0.00042107,
+    0
+  ],
+  "countsTotal": [
+    {
+      "date": "2020-01-01",
+      "count": 0,
+      "total": 0
+    },
+    {
+      "date": "2021-01-01",
+      "count": 0,
+      "total": 0
+    },
+    {
+      "date": "2022-01-01",
+      "count": 0,
+      "total": 0
+    },
+    {
+      "date": "2023-01-01",
+      "count": 0,
+      "total": 0
+    },
+    {
+      "date": "2024-01-01",
+      "count": 0,
+      "total": 0
+    },
+    {
+      "date": "2025-01-01",
+      "count": 6,
+      "total": 383486
+    },
+    {
+      "date": "2026-01-01",
+      "count": 112,
+      "total": 26598911
+    },
+    {
+      "date": "2027-01-01",
+      "count": 0,
+      "total": 0
+    }
+  ],
+  "emptyResult": false
+}
+```
+
 
 
 
