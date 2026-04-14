@@ -84,9 +84,26 @@ Example url:http://localhost:8080/services/lenient/web/20251029070506/https://ar
 
 ### Domain statistics
 Example url: http://localhost:8080/solrwayback/services/statistics/domain/?domain=archive.org&startdate=2010-01-01&enddate=2027-01-01&scale=YEAR
-
-
-
+```
+[
+  {
+    "date": "2010-01-01",
+    "ingoingLinks": 3117,
+    "sizeInKb": 12519,
+    "domain": "archive.org",
+    "contentTextLength": 19896,
+    "totalPages": 264
+  },
+  {
+    "date": "2011-01-01",
+    "ingoingLinks": 3468,
+    "sizeInKb": 27034,
+    "domain": "archive.org",
+    "contentTextLength": 9913,
+    "totalPages": 1058
+  }
+]
+```
 
 
 
