@@ -19,12 +19,14 @@ description with examples for that method.
 
 | Method        | Description    |  Payload    |         
 | ------------- | ------------- |------------- |
-| [/warc/header/](#/Warc-header)  | Load the WARC-header and HTTP header for a record  |  text  |
+|[/warc/header/](#/Warc-header)  | Load the WARC-header and HTTP header for a record  |  text  |
 |[/lenient/web/{path:.+}](#lenient-playback)| Lenient playback (fuzzy match) | Playback  |
 |[/statistics/domain](#domain-statistics)|Various collection statistics for a domain|JSON |
-|[/image](#image)| Load image from warc file and scale (for thumbnail etc.)| PNG 
+|[/image](#image)| Load image from warc file and scale (for thumbnail etc.)| PNG |
 |[/downloadRaw](#download-raw)| Returns the binary payload | Original MIME type |
-|[//export/linkgraph](#export-linkgraph)| Export linkgraph for query | CSV (Gephi format) |
+|[/export/linkgraph](#export-linkgraph)| Export linkgraph for query | CSV (Gephi format) |
+|[/export/warc](#export-warc)| Export all records from a query to a new WARC-file | warc or warc.gz |
+
 
 ## Examples
 
