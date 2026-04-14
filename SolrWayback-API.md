@@ -534,17 +534,16 @@ Example data:
 ```
 [
   {
-    "pagePreviewUrl": "https://solrwb-stage.kb.dk:4000/solrwayback/services/image/pagepreview?source_file_path=/netarkivet/032j/fildir/477122-433-20250112163127988-00003-kb-prod-har-001.kb.dk.warc.gz&offset=54244848&showToolbar=false",
+    "pagePreviewUrl": "http://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/warcs/fildir/477122-433-20250112163127988-00003-kb-prod-har-001.kb.dk.warc.gz&offset=54244848&showToolbar=false",
     "crawlDate": 1736699654000,
-    "solrWaybackUrl": "https://solrwb-stage.kb.dk:4000/solrwayback/services/view?source_file_path=/netarkivet/032j/fildir/477122-433-20250112163127988-00003-kb-prod-har-001.kb.dk.warc.gz&offset=54244848"
+    "solrWaybackUrl": "http://localhost:8080/solrwayback/services/view?source_file_path=/warcs/fildir/477122-433-20250112163127988-00003-kb-prod-har-001.kb.dk.warc.gz&offset=54244848"
   },
   {
-    "pagePreviewUrl": "https://solrwb-stage.kb.dk:4000/solrwayback/services/image/pagepreview?source_file_path=/netarkivet/026g/fildir/477258-433-20250114082212356-00005-kb-prod-har-014.kb.dk.warc.gz&offset=885072380&showToolbar=false",
+    "pagePreviewUrl": "http://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/warcs/fildir/477258-433-20250114082212356-00005-kb-prod-har-014.kb.dk.warc.gz&offset=885072380&showToolbar=false",
     "crawlDate": 1736849968000,
-    "solrWaybackUrl": "https://solrwb-stage.kb.dk:4000/solrwayback/services/view?source_file_path=/netarkivet/026g/fildir/477258-433-20250114082212356-00005-kb-prod-har-014.kb.dk.warc.gz&offset=885072380"
+    "solrWaybackUrl": "http://localhost:8080/solrwayback/services/view?source_file_path=/warcs/fildir/477258-433-20250114082212356-00005-kb-prod-har-014.kb.dk.warc.gz&offset=885072380"
   }
-]
-```
+]```
 
 ### Page previews year info
 Service path: /services/frontend/pagepreviewsyearinfo
