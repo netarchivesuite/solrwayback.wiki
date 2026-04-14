@@ -21,7 +21,7 @@ description with examples for that method.
 | ------------- | ------------- |------------- |
 | [/warc/header/parsed](#/warc/header)  | Load the WARC-header and HTTP header for a record  |  text  |
 |[/lenient/web/{path:.+}](#/lenien/web)| Lenient playback (fuzzy match) | Playback  |
-|[/statistics/domain](#Domain statistics)|Various collection statistics for a domain|JSON|
+|[/statistics/domain](#domain_statistics)|Various collection statistics for a domain|JSON|
 |a|a|a|
 
 
@@ -82,7 +82,7 @@ Example url:http://localhost:8080/services/lenient/web/20251029070506/https://ar
 
 
 
-### Domain statistics
+### domain_statistics
 
 
 
