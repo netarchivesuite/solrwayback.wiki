@@ -19,24 +19,10 @@ description with examples for that method.
 
 | Method        | Description    |  Payload    |         
 | ------------- | ------------- |------------- |
-| [/warc/header/](#/warc-header)  | Load the WARC-header and HTTP header for a record  |  text  |
-|[/lenient/web/{path:.+}](#/lenien/web)| Lenient playback (fuzzy match) | Playback  |
+| [/warc/header/](#/Warc-header)  | Load the WARC-header and HTTP header for a record  |  text  |
+|[/lenient/web/{path:.+}](#Lenient playback)| Lenient playback (fuzzy match) | Playback  |
 |[/statistics/domain](#domain-statistics)|Various collection statistics for a domain|JSON|
 |a|a|a|
-
-
-
-
-### Service methods for  **/services/frontend** 
-
-
-
-
-
-
-
-
-
 
 
 ## Examples
@@ -80,7 +66,8 @@ x-dr-appname: HYDRA
 Strict-Transport-Security: max-age=31536000 ; preload
 ```
 
-### /lenient/web/{path:.+}
+### Lenient playback
+Service path: /lenien/web
 Example url: 
 ```http://localhost:8080/services/lenient/web/20251029070506/https://archive.org/
 ```
