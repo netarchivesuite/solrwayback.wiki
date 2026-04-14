@@ -122,6 +122,7 @@ http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/t
 ### Export linkgraph
 
 Service path: /export/linkgraph
+
 Example url:
 ```
 http://localhost:8080/solrwayback/services/export/linkgraph?query=cats AND dogs
