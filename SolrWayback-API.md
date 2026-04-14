@@ -26,8 +26,6 @@ description with examples for that method.
 
 
 
- services/warc/header/?source_file_path=/warcs/test.warc.gz&offset=301937
-/lenient/web/20251029070506/https://archive.org/
 
 
 
@@ -37,24 +35,6 @@ description with examples for that method.
 
 
 
-
-
-
-
-
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
 
 
 
@@ -96,6 +76,9 @@ Connection: Transfer-Encoding
 x-dr-appname: HYDRA
 Strict-Transport-Security: max-age=31536000 ; preload
 ```
+
+### /lenient/web/{path:.+}
+Example url:http://localhost:8080/services/lenient/web/20251029070506/https://archive.org/
 
 
 
