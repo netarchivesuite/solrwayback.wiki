@@ -543,7 +543,8 @@ Example data:
     "crawlDate": 1736849968000,
     "solrWaybackUrl": "http://localhost:8080/solrwayback/services/view?source_file_path=/warcs/fildir/477258-433-20250114082212356-00005-kb-prod-har-014.kb.dk.warc.gz&offset=885072380"
   }
-]```
+]
+```
 
 ### Page previews year info
 Service path: /services/frontend/pagepreviewsyearinfo
