@@ -20,7 +20,7 @@ description with examples for that method.
 | Method        | Description    | Example URL | Payload     |
 | ------------- | ------------- |------------- |------------- |
 | [/warc/header/parsed](#/warc/header/parsed)  | Load the WARC-header and HTTP header for a record  | services/warc/header/?source_file_path=/warcs/test.warc.gz&offset=301937| text  |
-|[/lenient/web/{path:.+}](#/lenien/web)| Playback lenient||   |
+|[/lenient/web/{path:.+}](#/lenien/web)| Playback lenient|http://localhost:8080/solrwayback/services/web/20251029070506/https://archive.org/| Playback  |
 |||||
 |||||
 
