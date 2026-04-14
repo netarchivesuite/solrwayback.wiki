@@ -33,7 +33,7 @@ description with examples for that method.
 |[/export/zip](#export-zip)| Export records from a query to a ZIP archive file.| ZIP multifile |
 |[/getContentType](#get-content-type)| Get content encoding for a record| String (UTF-8) etc.|
 |[/generatepwid](#Generate-pwid) | Generate PWID for a single record | String|
-|[/timestampsforpage](#timestamps-for-page) | Find nearest crawl time for all resources on a HTML page used on playback | JSON |
+|[/timestampsforpage](#timestamps-for-page) | Find nearest crawl time for all resources on a HTML page used on playback | csv |
 
 ### Service methods for  **/services/frontend** 
 
@@ -41,9 +41,10 @@ description with examples for that method.
 | ------------- | ------------- |------------- |
 |[/smurf/text](#smurf-text)  | Generate statistics for text frequenzy over time |  JSON  |
 |[/smurf/tags](#smurf-tags)  | Generate statistics for  HTML element frequenzy over time |  JSON  |
+|[/graph/domain_result](#Graph-domain-result)  | Generate bar-chart data with domains for query (  |  JSON  |
 
 
-
+graph/domain_result
 ## Examples
 
 ### Warc header
@@ -429,6 +430,100 @@ Example data:
   "emptyResult": false
 }
 ```
+
+
+### Smurf text
+ServicePath: /services/frontend/smurf/text
+
+Example url:
+```
+http://localhost:8080/solrwayback/services/frontend/smurf/text/?q=corona&startdate=2020-01-01&enddate=2027-01-01&scale=YEAR
+```
+
+Example data:
+```
+{
+  "countPercent": [
+    3.8101440299999996,
+    3.4419411400000004,
+    1.6268630199999998,
+    0.98650153,
+    0.69178421,
+    0.5094841999999999,
+    0.44807909999999995,
+    0
+  ],
+  "countsTotal": [
+    {
+      "date": "2020-01-01",
+      "count": 60463029,
+      "total": 1586896150
+    },
+    {
+      "date": "2021-01-01",
+      "count": 48756132,
+      "total": 1416530092
+    },
+    {
+      "date": "2022-01-01",
+      "count": 37941803,
+      "total": 2332206374
+    },
+    {
+      "date": "2023-01-01",
+      "count": 23314403,
+      "total": 2363341806
+    },
+    {
+      "date": "2024-01-01",
+      "count": 15475230,
+      "total": 2237002505
+    },
+    {
+      "date": "2025-01-01",
+      "count": 10450815,
+      "total": 2051253979
+    },
+    {
+      "date": "2026-01-01",
+      "count": 1463077,
+      "total": 326522033
+    },
+    {
+      "date": "2027-01-01",
+      "count": 0,
+      "total": 0
+    }
+  ],
+  "emptyResult": false
+}
+```
+
+
+
+
+### Graph domain result
+ServicePath: /services/frontend/graph/domain_result
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/graph/domain_result/?q=corona&start=0&startdate=2025-01-01&enddate=2027-01-01&scale=YEAR
+```
+
+Example data:
+```
+{
+State,altinget.dk,amtsavisen.dk,avisendanmark.dk,berlin-nyt.dk,berlingske.dk,blazar.dk,borsen.dk,bt.dk,check-in.dk,danmarksfrihedsraad.com,dr.dk,e-pages.dk,folkets.dk,fyens.dk,gatesofvienna.net,gymnasieskolen.dk,heartbeats.dk,jakobsvejen.dk,jv.dk,jwplatform.com,kontrast.dk,kost.dk,kristeligt-dagblad.dk,lex.dk,navisen.dk,parkhuset.dk,polennu.dk,politiken.dk,pov.international,raeson.dk,saebyavis.dk,senest.dk,skagensavis.dk,soefart.dk,soendagaften.dk,solidaritet.dk,sonderborgnyt.dk,standby.dk,tv2bornholm.dk,tv2kosmopol.dk,tv2nord.dk,tv2ostjylland.dk,tvmidtvest.dk,ugeskriftet.dk,vafo.dk,version2.dk,watchmedier.dk,zetland.dk
+
+2025-01-01,104,19,18,0,23,45,28,91,0,412,835,0,0,98,0,0,28,0,165,2972,104,0,116,0,0,0,23,63,0,125,0,20,0,46,90,435,0,0,34,18,40,80,34,0,2244,0,36,16
+2026-01-01,1965,0,0,2551,0,0,0,1927,4018,0,2912,2037,3234,1827,2170,57174,4104,5460,3373,0,2038,2886,0,9796,5329,6146,0,3670,1984,7950,2173,0,2280,0,8807,1944,2504,10393,0,0,0,0,0,2906,6096,3056,0,0
+2027-01-01,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+```
+
+
+
+
 
 
 
