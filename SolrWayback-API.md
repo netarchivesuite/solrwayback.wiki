@@ -19,9 +19,9 @@ description with examples for that method.
 
 | Method        | Description    |  Payload    |         
 | ------------- | ------------- |------------- |
-| [/warc/header/parsed](#/warc/header/parsed)  | Load the WARC-header and HTTP header for a record  |  text  |
+| [/warc/header/parsed](#/warc/header)  | Load the WARC-header and HTTP header for a record  |  text  |
 |[/lenient/web/{path:.+}](#/lenien/web)| Lenient playback (fuzzy match) | Playback  |
-|a|a|a|
+|[/statistics/domain](#Domain statistics)|Various collection statistics for a domain|JSON|
 |a|a|a|
 
 
@@ -41,7 +41,7 @@ description with examples for that method.
 
 ## Examples
 
-### /warc/header/parsed
+### /warc/header/
 Example url: 
 ```
 http://localhost:8080/solrwayback/services/warc/header/?source_file_path=/warcs/test.warc.gz&offset=301937
@@ -82,7 +82,7 @@ Example url:http://localhost:8080/services/lenient/web/20251029070506/https://ar
 
 
 
-
+### Domain statistics
 
 
 
