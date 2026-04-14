@@ -28,6 +28,8 @@ description with examples for that method.
 |[/export/warc](#export-warc)| Export all records from a query to warc-file | warc/warc.gz |
 |[/export/warcExpanded](#export-warc-expanded)| Export all records from a query to warc-file include HTML page resources | warc/warc.gz |
 |[/image/pagepreview](#image-pagepreview)| Generate a screenshot for a webpage | PNG |
+|[/export/fields](#export-fields)| Export fields from a query to CVS file | CSV/CVS.gz |
+
 
 
 ## Examples
@@ -158,6 +160,17 @@ Example url:
 ```
 https://localhost:8080/solrwayback/services/image/pagepreview?source_file_path=/warcs/test.warc.gz&offset=914346010
 ```
+
+
+### Export fields
+ServicePath: /export/fields
+Example url:
+```
+https://solrwb-liveqa.kb.dk:4000/solrwayback/services/export/fields?query=cats AND dogs AND funny&fields=id,index_time,author,description,keywords,description,license_url,content,content_encoding&flatten=false&format=csv&gzip=false
+
+```
+
+
 
 
 
