@@ -21,8 +21,8 @@ description with examples for that method.
 | ------------- | ------------- |------------- |
 | [/warc/header/](#/Warc-header)  | Load the WARC-header and HTTP header for a record  |  text  |
 |[/lenient/web/{path:.+}](#lenient-playback)| Lenient playback (fuzzy match) | Playback  |
-|[/statistics/domain](#domain-statistics)|Various collection statistics for a domain|JSON|
-|a|a|a|
+|[/statistics/domain](#domain-statistics)|Various collection statistics for a domain|JSON |
+|[/image](#image)| Load image from warc file and scale (thumbnail etc.)| PNG |
 
 
 ## Examples
@@ -102,18 +102,17 @@ Example url:
 ]
 ```
 
+### Image
 
 
 
 
 
 
-
-
-
-
-
-
+Example url:
+```
+https://localhost:8080/solrwayback/services/image?source_file_path=/warcs/test.warc.gz&offset=914346010&height=200&width=200
+```
 
 
 
