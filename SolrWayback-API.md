@@ -20,7 +20,7 @@ description with examples for that method.
 | Method        | Description    |  Payload    |         
 | ------------- | ------------- |------------- |
 | [/warc/header/](#/Warc-header)  | Load the WARC-header and HTTP header for a record  |  text  |
-|[/lenient/web/{path:.+}](#Lenient playback)| Lenient playback (fuzzy match) | Playback  |
+|[/lenient/web/{path:.+}](#lenient-playback)| Lenient playback (fuzzy match) | Playback  |
 |[/statistics/domain](#domain-statistics)|Various collection statistics for a domain|JSON|
 |a|a|a|
 
