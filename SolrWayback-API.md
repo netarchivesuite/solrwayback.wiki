@@ -83,7 +83,7 @@ Example url:http://localhost:8080/services/lenient/web/20251029070506/https://ar
 
 
 ### Domain statistics
-
+Example url: http://localhost:8080/solrwayback/services/statistics/domain/?domain=archive.org&startdate=2010-01-01&enddate=2027-01-01&scale=YEAR
 
 
 
