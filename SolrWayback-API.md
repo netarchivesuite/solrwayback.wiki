@@ -680,6 +680,7 @@ http://localhost:8080/solrwayback/services/frontend/wordcloud/domain?domain=dr.d
 ```
 
 Example:
+
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/6079bb22-cb19-47d8-bdc0-01959cedc2a5" />
 
 
