@@ -49,6 +49,7 @@ description with examples for that method.
 |[/images/search/location](#images-search-location)  | Search for images by lattitude ,longitude and radius (exit metadata) | JSON  |
 |[/wordcloud/domain](#wordcloud-domain)  | Generate non-deterministic wordcloud image for a domain | PNG  |
 |[/wordcloud/query](#wordcloud-query)  | Generate non-deterministic wordcloud image from a query | PNG  |
+|[/wordcloud/wordfrequency](#wordcloud-wordfrequency)  | Generate non-deterministic word count from a query | JSON  |
 
 graph/domain_result
 ## Examples
@@ -700,7 +701,7 @@ Example:
 
 
 
-### Images search location
+### Wordcloud wordfrequency
 Service path: /services/frontend/wordcloud/wordfrequency
 
 Example url:
