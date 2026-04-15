@@ -694,6 +694,7 @@ http://localhost:8080/solrwayback/services/frontend/wordcloud/query&q="donald tr
 ```
 
 Example:
+
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/67327f12-121d-400a-bdd8-c30c199d3ebe" />
 
 
