@@ -700,6 +700,23 @@ Example:
 
 
 
+### Images search location
+Service path: /services/frontend/wordcloud/wordfrequency
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/wordcloud/wordfrequency?q="Donald Trump"
+```
+
+Example data:
+```
+[
+{"count":106112,"word":"trump"},{"count":59198,"word":"donald"},{"count":28777,"word":"finans"},{"count":16971,"word":"politik"},{"count":16356,"word":"trumps"},{"count":15041,"word":"præsident"},{"count":12015,"word":"internationalt"},{"count":11621,"word":"briefing"},{"count":11356,"word":"2016"},{"count":11342,"word":"2017"},{"count":11274,"word":"amerikanske"},{"count":11023,"word":"seneste"},{"count":10133,"word":"clinton"},{"count":7876,"word":"that"},{"count":7754,"word":"berlingske"},{"count":7440,"word":"økonomi"},{"count":7245,"word":"kontakt"},{"count":7229,"word":"hillary"},{"count":7074,"word":"with"},{"count":7040,"word":"nyheder"},{"count":6930,"word":"washington"},{"count":6360,"word":"debat"},{"count":6306,"word":"amerikansk"},{"count":5872,"word":"erhverv"},{"count":5691,"word":"investor"},{"count":5648,"word":"usa's"},{"count":5641,"word":"nyhedsbreve"},{"count":5464,"word":"dansk"},{"count":5371,"word":"york"},{"count":5345,"word":"juni"},{"count":5233,"word":"giver"},
+....
+]
+```
+
 
 
 
