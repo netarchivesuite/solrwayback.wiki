@@ -47,8 +47,8 @@ description with examples for that method.
 |[/harvestDates](#harvest-dates)  | Genererate list of all crawl times fom a specific url (calendar) |  JSON  |
 |[/images/search](#images-search)  | Search for images by query | JSON  |
 |[/images/search/location](#images-search-location)  | Search for images by lattitude ,longitude and radius (exit metadata) | JSON  |
-|[/wordcloud/domain](#wordcloud-domain)  | Generate non-deterministic wordcloud image for a domain.| PNG  |
-
+|[/wordcloud/domain](#wordcloud-domain)  | Generate non-deterministic wordcloud image for a domain | PNG  |
+|[/wordcloud/query](#wordcloud-query)  | Generate non-deterministic wordcloud image from a query | PNG  |
 
 graph/domain_result
 ## Examples
@@ -682,6 +682,21 @@ http://localhost:8080/solrwayback/services/frontend/wordcloud/domain?domain=dr.d
 Example:
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/6079bb22-cb19-47d8-bdc0-01959cedc2a5" />
+
+
+### Wordcloud query
+Service path: /services/frontend/wordcloud/query
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/wordcloud/query&q="donald trump"
+```
+
+Example:
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/67327f12-121d-400a-bdd8-c30c199d3ebe" />
+
+
 
 
 
