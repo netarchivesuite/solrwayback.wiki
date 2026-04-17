@@ -853,7 +853,7 @@ Service path: /services/frontend/solr/search/results
 Example url:
 
 ```
-https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/solr/search/results?query=computers&grouping=false&fq=domain:microsoft.com
+http://localhost:8080/solrwayback/services/frontend/solr/search/results?query=computers&grouping=false&fq=domain:microsoft.com
 
 ```
 
