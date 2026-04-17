@@ -821,7 +821,7 @@ Service path: /services/frontend//util/normalizeurl
 Example url:
 
 ```
-https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/util/normalizeurl?url=http://pølser.dk/INDEX.HTML
+http://localhost80800/solrwayback/services/frontend/util/normalizeurl?url=http://pølser.dk/INDEX.HTML
 ```
 
 Reponse:
