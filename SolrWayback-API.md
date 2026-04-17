@@ -51,7 +51,9 @@ description with examples for that method.
 |[/wordcloud/query](#wordcloud-query)  | Generate non-deterministic wordcloud image from a query | PNG  |
 |[/wordcloud/wordfrequency](#wordcloud-wordfrequency)  | Generate non-deterministic word count from a query | JSON  |
 |[/util/normalizeurl](#normalize-url)  | Normalize URL and puny code domain | JSON  |
-|[upload/gethash](#upload-gethash)  | Search by uploading a fil and return all entries with same SHA1 hash. | JSON   |
+|[/upload/gethash](#upload-gethash)  | Search by uploading a fil and return all entries with same SHA1 hash. | JSON   |
+|[solr/search/results"](#solr-search-result)  |Seach by query, filter query| JSON   |
+
 
 graph/domain_result
 ## Examples
@@ -842,6 +844,21 @@ http://localhost80800/solrwayback/services/frontend/upload/gethash
 ```
 
 Reponse: Solr document in JSON format
+
+
+
+### Solr search results
+Service path: /services/frontend/solr/search/results 
+
+Example url:
+
+```
+https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/solr/search/results?query=computers&grouping=false&fq=domain:microsoft.com
+
+```
+
+Reponse: Solr document in JSON format
+
 
 
 
