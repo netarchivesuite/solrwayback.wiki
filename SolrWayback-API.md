@@ -59,8 +59,7 @@ description with examples for that method.
 |[/properties/solrwaybackweb](#properties-solrwaybackweb)  | Load various properties from properties files used by frontend| JSON   |
 |[/tools/linkgraph](#tools-linkgraph)  | Load various properties from properties files used by frontend| JSON (D3.js format)  |
 |[/images/logo](#images-logo)  | Load the custom defined logo in top left corner of the frontend | Image type |
-
-|[images/htmlpage](#images-htmlpage)  | Find all images on a webpage (img-tag) with links to image | JSON |
+|[/images/htmlpage](#images-htmlpage)  | Find all images on a webpage (img-tag) with links to image | JSON |
 
 /tools/linkgraph
 graph/domain_result
