@@ -57,9 +57,9 @@ description with examples for that method.
 |[/solr/search/facets/loadmore](#solr-search-facets-load-more)  | Same as /solr/search/facet with higher facet limit | JSON   |
 |[/solr/idlookup](#solr-idlookup)  | Load a single solr document with all fields| JSON   |
 |[/properties/solrwaybackweb](#properties-solrwaybackweb)  | Load various properties from properties files used by frontend| JSON   |
+|[/tools/linkgraph](#tools-linkgraph)  | Load various properties from properties files used by frontend| JSON (D3.js format)  |
 
-
-
+/tools/linkgraph
 graph/domain_result
 ## Examples
 
@@ -946,6 +946,62 @@ Reponse:
 }
 ```
 
+### Tools linkgraph
+Service path: /services/frontend/tools/linkgraph
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/services/frontend/tools/linkgraph/?domain=kb.dk&facetLimit=25&ingoing=false&dateStart=883609200000&dateEnd=1776417971408
+```
+
+Reponse:
+
+```
+{
+  "nodes": [
+    {
+      "name": "danbib.dk",
+      "group": 0,
+      "size": 5,
+      "color": null
+    },
+    {
+      "name": "auc.dk",
+      "group": 1,
+      "size": 5,
+      "color": null
+    },
+    {
+      "name": "ekstrabladet.dk",
+      "group": 2,
+      "size": 5,
+      "color": null
+    },
+   ...
+  ],
+  "links": [
+    {
+      "source": 189,
+      "target": 24,
+      "weight": 5
+    },
+    {
+      "source": 80,
+      "target": 92,
+      "weight": 5
+    },
+    {
+      "source": 80,
+      "target": 177,
+      "weight": 5
+    },
+
+...
+
+  ]
+}
+
+```
 
 
 
