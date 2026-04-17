@@ -54,6 +54,8 @@ description with examples for that method.
 |[/upload/gethash](#upload-gethash)  | Search by uploading a fil and return all entries with same SHA1 hash. | JSON   |
 |[solr/search/results](#solr-search-results)  | Search by query, filter query etc. to find solr documents| JSON   |
 |[solr/search/facets](#solr-search-facets)  | Search by query, filter query etc. and get facets | JSON   |
+|[solr/search/facets/loadmore](#solr-search-facets-load-more)  | Same as /solr/search/facet with higher facet limit | JSON   |
+
 
 graph/domain_result
 ## Examples
@@ -873,6 +875,18 @@ http://localhost:8080/solrwayback/services/frontend/solr/search/facets?query=com
 
 Reponse: Solr document in JSON format (only facets, no results)
 
+
+### Solr search facets load more
+Service path: /services/frontend/solr/search/facets/loadmore
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/solr/search/facets/loadmore?query=computers&grouping=false&fq=domain:microsoft.com
+
+```
+
+Reponse: Solr document in JSON format (only facets, no results)
 
 
 
