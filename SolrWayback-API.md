@@ -869,7 +869,7 @@ Service path: /services/frontend/solr/search/facets
 Example url:
 
 ```
-http://localhost:8080/solrwayback/services/frontend/solr/search/facets?query=computers&grouping=false&fq=domain:microsoft.com
+http://localhost:8080/solrwayback/services/frontend/solr/search/facets?query=computers&fq=domain:microsoft.com
 
 ```
 
@@ -882,7 +882,7 @@ Service path: /services/frontend/solr/search/facets/loadmore
 Example url:
 
 ```
-http://localhost:8080/solrwayback/services/frontend/solr/search/facets/loadmore?query=computers&grouping=false&fq=domain:microsoft.com
+http://localhost:8080/solrwayback/services/frontend/solr/search/facets/loadmore?query=computers&fq=domain:microsoft.com
 
 ```
 
