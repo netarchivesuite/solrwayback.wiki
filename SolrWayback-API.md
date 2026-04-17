@@ -890,7 +890,7 @@ http://localhost:8080/solrwayback/services/frontend/solr/search/facets/loadmore?
 Reponse: Solr document in JSON format (only facets, no results)
 
 
-### Solr lookup
+### Solr idlookup
 Service path: /services/frontend/solr/idlookup
 
 Example url:
