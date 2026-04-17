@@ -60,6 +60,7 @@ description with examples for that method.
 |[/tools/linkgraph](#tools-linkgraph)  | Load various properties from properties files used by frontend| JSON (D3.js format)  |
 |[/images/logo](#images-logo)  | Load the custom defined logo in top left corner of the frontend | Image type |
 
+|[images/htmlpage](#images-htmlpage)  | Find all images on a webpage (img-tag) with links to image | JSON |
 
 /tools/linkgraph
 graph/domain_result
@@ -1016,6 +1017,40 @@ http://localhost:8080/solrwayback/services/services/frontend/images/logo
 
 Reponse:
 Custom defined logo (full size). Will be scaled in the frontend.
+
+### Images htmlpage
+Service path: /services/frontend/images/logo
+Example url:
+
+```
+https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/images/htmlpage/?source_file_path=/warcs/test.warc.gz&offset=52655649
+```
+
+Reponse:
+
+[
+  {
+    "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/test.warc.gz&offset=5694361",
+    "imageUrl": "http://localhost:8080/solrwayback/services/image?source_file_path=/warcs/test.warc.gz&offset=5694361",
+    "hash": "sha1:2P42IT3QGVP4ATHMO4YBRBVVIQUA4XC2",
+    "urlNorm": "http://gfx.cphmerchandise.dk/54.png",
+    "latitude": null,
+    "longitude": null,
+    "resourceName": null,
+    "lastModified": 0
+  },
+  {
+    "downloadUrl": "https//localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/test.warc.gz&offset=6546673",
+    "imageUrl": "http:localgost:8080/solrwayback/services/image?source_file_path=/warcs/test.warc.gz&offset=6546673",
+    "hash": "sha1:76XH66ZKMMTNHQROTOI6ZY6M4UARK7GE",
+    "urlNorm": "http://gfx.cphmerchandise.dk/57.png",
+    "latitude": null,
+    "longitude": null,
+    "resourceName": null,
+    "lastModified": 0
+  }
+]
+
 
 
 
