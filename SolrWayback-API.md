@@ -52,7 +52,7 @@ description with examples for that method.
 |[/wordcloud/wordfrequency](#wordcloud-wordfrequency)  | Generate non-deterministic word count from a query | JSON  |
 |[/util/normalizeurl](#normalize-url)  | Normalize URL and puny code domain | JSON  |
 |[/upload/gethash](#upload-gethash)  | Search by uploading a fil and return all entries with same SHA1 hash. | JSON   |
-|[solr/search/results](#solr-search-results)  |Seach by query, filter query| JSON   |
+|[solr/search/results](#solr-search-results)  | Search by query, filter query etc.| JSON   |
 
 
 graph/domain_result
