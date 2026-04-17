@@ -1027,7 +1027,7 @@ https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/images/htmlpage/?so
 ```
 
 Reponse:
-
+```
 [
   {
     "downloadUrl": "http://localhost:8080/solrwayback/services/downloadRaw?source_file_path=/warcs/test.warc.gz&offset=5694361",
@@ -1050,7 +1050,7 @@ Reponse:
     "lastModified": 0
   }
 ]
-
+```
 
 
 
