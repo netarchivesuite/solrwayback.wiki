@@ -55,6 +55,7 @@ description with examples for that method.
 |[/solr/search/results](#solr-search-results)  | Search by query, filter query etc. to find solr documents| JSON   |
 |[/solr/search/facets](#solr-search-facets)  | Search by query, filter query etc. and get facets | JSON   |
 |[/solr/search/facets/loadmore](#solr-search-facets-load-more)  | Same as /solr/search/facet with higher facet limit | JSON   |
+|[/solr/idlookup](#solr-idlookup)  | Load a single solr document with all fields| JSON   |
 
 
 graph/domain_result
@@ -889,6 +890,17 @@ http://localhost:8080/solrwayback/services/frontend/solr/search/facets/loadmore?
 Reponse: Solr document in JSON format (only facets, no results)
 
 
+### Solr lookup
+Service path: /services/frontend/solr/idlookup
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/solr/idlookup?id=20180519013016%2Fn34ec%2BmacqOYi2EIMgWcpA%3D%3D
+
+```
+
+Reponse: Single Solr document in JSON format
 
 
 
