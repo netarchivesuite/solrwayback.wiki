@@ -58,7 +58,7 @@ description with examples for that method.
 |[/solr/idlookup](#solr-idlookup)  | Load a single solr document with all fields| JSON   |
 |[/properties/solrwaybackweb](#properties-solrwaybackweb)  | Load various properties from properties files used by frontend| JSON   |
 |[/tools/linkgraph](#tools-linkgraph)  | Load various properties from properties files used by frontend| JSON (D3.js format)  |
-|[/(#images-logo)  | Load the custom defined logo in top left corner of the frontend | Image type |
+|[/images/logo](#images-logo)  | Load the custom defined logo in top left corner of the frontend | Image type |
 
 
 /tools/linkgraph
