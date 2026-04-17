@@ -52,9 +52,9 @@ description with examples for that method.
 |[/wordcloud/wordfrequency](#wordcloud-wordfrequency)  | Generate non-deterministic word count from a query | JSON  |
 |[/util/normalizeurl](#normalize-url)  | Normalize URL and puny code domain | JSON  |
 |[/upload/gethash](#upload-gethash)  | Search by uploading a fil and return all entries with same SHA1 hash. | JSON   |
-|[solr/search/results](#solr-search-results)  | Search by query, filter query etc. to find solr documents| JSON   |
-|[solr/search/facets](#solr-search-facets)  | Search by query, filter query etc. and get facets | JSON   |
-|[solr/search/facets/loadmore](#solr-search-facets-load-more)  | Same as /solr/search/facet with higher facet limit | JSON   |
+|[/solr/search/results](#solr-search-results)  | Search by query, filter query etc. to find solr documents| JSON   |
+|[/solr/search/facets](#solr-search-facets)  | Search by query, filter query etc. and get facets | JSON   |
+|[/solr/search/facets/loadmore](#solr-search-facets-load-more)  | Same as /solr/search/facet with higher facet limit | JSON   |
 
 
 graph/domain_result
