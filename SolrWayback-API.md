@@ -51,7 +51,7 @@ description with examples for that method.
 |[/wordcloud/query](#wordcloud-query)  | Generate non-deterministic wordcloud image from a query | PNG  |
 |[/wordcloud/wordfrequency](#wordcloud-wordfrequency)  | Generate non-deterministic word count from a query | JSON  |
 |[/util/normalizeurl](#normalize-url)  | Normalize URL and puny code domain | JSON  |
-
+|[upload/gethash](#upload-gethash)  | Search by uploading a fil and return all entries with same SHA1 hash. | JSON   |
 
 graph/domain_result
 ## Examples
@@ -816,7 +816,7 @@ Example data:
 
 
 ### Normalize url
-Service path: /services/frontend//util/normalizeurl
+Service path: /services/frontend/util/normalizeurl
 
 Example url:
 
@@ -828,6 +828,20 @@ Reponse:
 ```
 {"url":"http://xn--plser-vua.dk/index.html"}
 ```
+
+
+
+
+### Upload gethash
+Service path: /services/frontend/upload/gethash (POST with attachment)
+
+Example url:
+
+```
+http://localhost80800/solrwayback/services/frontend/upload/gethash
+```
+
+Reponse: Solr document in JSON format
 
 
 
