@@ -857,7 +857,7 @@ http://localhost:8080/solrwayback/services/frontend/solr/search/results?query=co
 
 ```
 
-Reponse: Solr document in JSON format
+Reponse: Solr document in JSON format (no facets, only results)
 
 
 
