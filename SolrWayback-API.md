@@ -52,8 +52,8 @@ description with examples for that method.
 |[/wordcloud/wordfrequency](#wordcloud-wordfrequency)  | Generate non-deterministic word count from a query | JSON  |
 |[/util/normalizeurl](#normalize-url)  | Normalize URL and puny code domain | JSON  |
 |[/upload/gethash](#upload-gethash)  | Search by uploading a fil and return all entries with same SHA1 hash. | JSON   |
-|[solr/search/results](#solr-search-results)  | Search by query, filter query etc.| JSON   |
-
+|[solr/search/results](#solr-search-results)  | Search by query, filter query etc. to find solr documents| JSON   |
+|[solr/search/facets](#solr-search-facets)  | Search by query, filter query etc. and get facets | JSON   |
 
 graph/domain_result
 ## Examples
@@ -860,6 +860,18 @@ http://localhost:8080/solrwayback/services/frontend/solr/search/results?query=co
 Reponse: Solr document in JSON format (no facets, only results)
 
 
+
+### Solr search facets
+Service path: /services/frontend/solr/search/facets
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/solr/search/facets?query=computers&grouping=false&fq=domain:microsoft.com
+
+```
+
+Reponse: Solr document in JSON format (only facets, no results)
 
 
 
