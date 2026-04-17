@@ -58,6 +58,8 @@ description with examples for that method.
 |[/solr/idlookup](#solr-idlookup)  | Load a single solr document with all fields| JSON   |
 |[/properties/solrwaybackweb](#properties-solrwaybackweb)  | Load various properties from properties files used by frontend| JSON   |
 |[/tools/linkgraph](#tools-linkgraph)  | Load various properties from properties files used by frontend| JSON (D3.js format)  |
+|[/(#images-logo)  | Load the custom defined logo in top left corner of the frontend | Image type |
+
 
 /tools/linkgraph
 graph/domain_result
@@ -1002,6 +1004,18 @@ Reponse:
 }
 
 ```
+
+
+### Images logo
+Service path: /services/frontend/images/logo
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/services/frontend/images/logo
+```
+
+Reponse:
+Custom defined logo (full size). Will be scaled in the frontend.
 
 
 
