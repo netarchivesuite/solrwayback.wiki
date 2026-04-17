@@ -56,6 +56,8 @@ description with examples for that method.
 |[/solr/search/facets](#solr-search-facets)  | Search by query, filter query etc. and get facets | JSON   |
 |[/solr/search/facets/loadmore](#solr-search-facets-load-more)  | Same as /solr/search/facet with higher facet limit | JSON   |
 |[/solr/idlookup](#solr-idlookup)  | Load a single solr document with all fields| JSON   |
+|[/properties/solrwaybackweb](#properties-solrwaybackweb)  | Load various properties from properties files used by frontend| JSON   |
+
 
 
 graph/domain_result
@@ -901,6 +903,49 @@ http://localhost:8080/solrwayback/services/frontend/solr/idlookup?id=20180519013
 ```
 
 Reponse: Single Solr document in JSON format
+
+
+
+### Properties solrwaybackweb
+Service path: /services/frontend/properties/solrwaybackweb
+
+Example url:
+
+```
+http://localhost:8080/solrwayback/services/frontend/properties/solrwaybackweb
+
+```
+
+Reponse:
+```
+{
+  "leaflet.attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors",
+  "top.left.logo.image": "https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/images/logo",
+  "playback.alternative.engine": "https://pywb-test.kb.dk/myindex/",
+  "wayback.baseurl": "https://solrwb-test.kb.dk:4000/solrwayback/",
+  "allow.export.zip": "true",
+  "wordcloud.stopwords": "[ad, af, aldrig, alle, alt, anden, andet, andre, at, bare, begge, blev, blive, bliver, da, de, dem, den, denne, der, deres, det, dette, dig, din, dine, disse, dit, dog, du, efter, ej, eller, en, end, ene, eneste, enhver, er, et, fem, fik, fire, flere, fleste, for, fordi, forrige, fra, få, får, før, god, godt, ham, han, hans, har, havde, have, hej, helt, hende, hendes, her, hos, hun, hvad, hvem, hver, hvilken, hvis, hvor, hvordan, hvorfor, hvornår, i, ikke, ind, ingen, intet, ja, jeg, jer, jeres, jo, kan, kom, komme, kommer, kun, kunne, lad, lav, lidt, lige, lille, man, mange, med, meget, men, mens, mere, mig, min, mine, mit, mod, må, ned, nej, ni, nogen, noget, nogle, nu, ny, nyt, når, nær, næste, næsten, og, også, okay, om, op, os, otte, over, på, se, seks, selv, ser, ses, sig, sige, sin, sine, sit, skal, skulle, som, stor, store, syv, så, sådan, tag, tage, thi, ti, til, to, tre, ud, under, var, ved, vi, vil, ville, vor, vores, være, været, alene, allerede, alligevel, altid, bag, blandt, burde, bør, dens, derefter, derfor, derfra, deri, dermed, derpå, derved, egen, ellers, endnu, ens, enten, flest, foran, først, gennem, gjorde, gjort, gør, gøre, gørende, hel, heller, hen, henover, herefter, heri, hermed, herpå, hvilke, hvilkes, hvorefter, hvorfra, hvorhen, hvori, hvorimod, hvorved, igen, igennem, imellem, imens, imod, indtil, langs, lave, lavet, ligesom, længere, mellem, mest, mindre, mindst, måske, nemlig, nogensinde, nok, omkring, overalt, samme, sammen, selvom, senere, siden, stadig, synes, syntes, således, temmelig, tidligere, tilbage, tit, uden, udover, undtagen, via, vore, vær, øvrigt]",
+  "stats.fields.all": "[links, domain, elements_used, content_type, content_language, links_images, type, content_length, crawl_year, content_text_length, image_height, image_width, image_size, wayback_date ]",
+  "leaflet.source": "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+  "search.pagination": "40",
+  "solrwayback.version": "5.4.3-SNAPSHOT",
+  "export.csv.fields": "id,index_time, author, description,keywords,description,license_url,content,content_encoding,content_length,content_language, content_type_droid,content_type_ext,content_type_full,content_type_norm,content_type_served,content_type_tika,content_type,content_type_version,elements_used,hash,wayback_date,crawl_date,crawl_year,url_norm,url_path,url,url_type,domain,host,host_surt,public_suffix,resourcename,image_size,links_images,links_domains,links_hosts,links_hosts_surts,links_norm,links_public_suffixes,links,server,status_code,generator,redirect_to_norm,source_file_path,source_file_offset,source_file,text,title,type,warc_key_id,warc_ip ,ssdeep_hash_bs_3, ssdeep_hash_bs_6, ssdeep_hash_bs_12, ssdeep_hash_bs_24, ssdeep_hash_bs_48, ssdeep_hash_bs_96,ssdeep_hash_bs_192,arc_orig,arc_job,arc_full,arc_harvest,arc_name,arc_harvesttime",
+  "facets": "[domain, content_type_norm, type, crawl_year, status_code, public_suffix, keywords]",
+  "playback.disabled": "false",
+  "maps.radius": "50000",
+  "maps.longitude": "10.20",
+  "webapp.baseurl": "/solrwayback/",
+  "playback.primary.engine": null,
+  "stats.fields.numeric": "[links, domain, elements_used, content_type, content_language, links_images, type, content_length, crawl_year, content_text_length, image_height, image_width, image_size, wayback_date ]",
+  "allow.export.warc": "true",
+  "allow.export.csv": "true",
+  "archive.start.year": "1998",
+  "search.uploaded.file.disabled": "false",
+  "top.left.logo.image.link": "https://www.kb.dk/",
+  "maps.latitude": "56.17"
+}
+```
+
 
 
 
