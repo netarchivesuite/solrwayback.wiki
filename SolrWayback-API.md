@@ -50,7 +50,7 @@ description with examples for that method.
 |[/wordcloud/domain](#wordcloud-domain)  | Generate non-deterministic wordcloud image for a domain | PNG  |
 |[/wordcloud/query](#wordcloud-query)  | Generate non-deterministic wordcloud image from a query | PNG  |
 |[/wordcloud/wordfrequency](#wordcloud-wordfrequency)  | Generate non-deterministic word count from a query | JSON  |
-|[/util/normalizeurl](#normalize_url)  | Normalize URL and puny code domain | JSON  |
+|[/util/normalizeurl](#normalize-url)  | Normalize URL and puny code domain | JSON  |
 
 
 graph/domain_result
@@ -821,7 +821,7 @@ Service path: /services/frontend//util/normalizeurl
 Example url:
 
 ```
-https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/util/normalizeurl?url=http://p%C3%B8lser.dk/INDEX.HTML
+https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/util/normalizeurl?url=http://pølser.dk/INDEX.HTML
 ```
 
 Reponse:
