@@ -1080,8 +1080,6 @@ Reponse:
 ]
 ```
 
-
-
 ### Statistics percentilestats
 Service path: /services/frontend/d/statistics/percentilestats
 
@@ -1104,7 +1102,4 @@ Reponse:
     }
   }
 ]```
-
-
-
 
