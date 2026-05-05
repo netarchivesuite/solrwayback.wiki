@@ -60,6 +60,7 @@ description with examples for that method.
 |[/tools/linkgraph](#tools-linkgraph)  | Load various properties from properties files used by frontend| JSON (D3.js format)  |
 |[/images/logo](#images-logo)  | Load the custom defined logo in top left corner of the frontend | Image type |
 |[/images/htmlpage](#images-htmlpage)  | Find all images on a webpage (img-tag) with links to image | JSON |
+|[/statistics/querystats](#statistics-querystats)  | Get statistics information about fields for a query| JSON |
 
 /tools/linkgraph
 graph/domain_result
@@ -1050,6 +1051,38 @@ Reponse:
   }
 ]
 ```
+
+
+### Statistics querystats
+Service path: /services/frontend/d/statistics/querystats
+Example url:
+
+```
+https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/statistics/querystats?query=content_type_norm:pdf&fields=content_text_length
+```
+
+Reponse:
+```
+[
+  {
+    "name": "content_text_length",
+    "min": 0,
+    "max": 524247,
+    "sum": 2561548591642,
+    "count": 133190482,
+    "missing": 33724452,
+    "mean": 19232.219548856352,
+    "sumOfSquares": 435747503232688500,
+    "stddev": 53867.73786477073
+  }
+]
+```
+
+
+
+
+
+
 
 
 
