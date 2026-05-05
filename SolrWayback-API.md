@@ -61,7 +61,7 @@ description with examples for that method.
 |[/images/logo](#images-logo)  | Load the custom defined logo in top left corner of the frontend | Image type |
 |[/images/htmlpage](#images-htmlpage)  | Find all images on a webpage (img-tag) with links to image | JSON |
 |[/statistics/querystats](#statistics-querystats)  | Get statistics information about fields for a query| JSON |
-|[/statistics/percentilestats(#statistics-percentilestats)  | Get statistics information about a numeric field for a query| JSON |
+|[/statistics/percentilestats](#statistics-percentilestats)  | Get percentile statistics information about a numeric field for a query| JSON |
 
 /tools/linkgraph
 graph/domain_result
