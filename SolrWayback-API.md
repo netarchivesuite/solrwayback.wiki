@@ -61,6 +61,7 @@ description with examples for that method.
 |[/images/logo](#images-logo)  | Load the custom defined logo in top left corner of the frontend | Image type |
 |[/images/htmlpage](#images-htmlpage)  | Find all images on a webpage (img-tag) with links to image | JSON |
 |[/statistics/querystats](#statistics-querystats)  | Get statistics information about fields for a query| JSON |
+|[/statistics/percentilestats(#statistics-percentilestats)  | Get statistics information about a numeric field for a query| JSON |
 
 /tools/linkgraph
 graph/domain_result
@@ -1023,7 +1024,7 @@ Service path: /services/frontend/images/logo
 Example url:
 
 ```
-https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/images/htmlpage/?source_file_path=/warcs/test.warc.gz&offset=52655649
+http://localhost:8080//solrwayback/services/frontend/images/htmlpage/?source_file_path=/warcs/test.warc.gz&offset=52655649
 ```
 
 Reponse:
@@ -1059,7 +1060,7 @@ Service path: /services/frontend/d/statistics/querystats
 Example url:
 
 ```
-https://solrwb-test.kb.dk:4000/solrwayback/services/frontend/statistics/querystats?query=content_type_norm:pdf&fields=content_text_length
+http://localhost:8080//solrwayback/services/frontend/statistics/querystats?query=content_type_norm:pdf&fields=content_text_length
 ```
 
 Reponse:
@@ -1081,8 +1082,28 @@ Reponse:
 
 
 
+### Statistics percentilestats
+Service path: /services/frontend/d/statistics/percentilestats
 
+Example url:
 
+```
+http://localhost:8080//solrwayback/services/frontend/statistics/percentilestats?query=content_type_norm:pdf&fields=content_text_length&percentiles=25&percentiles=50&percentiles=75&percentiles=100
+```
+
+Reponse:
+```
+[
+  {
+    "name": "content_text_length",
+    "percentiles": {
+      "25.0": 824.2126555974706,
+      "50.0": 3015.147482670994,
+      "75.0": 12156.82355642039,
+      "100.0": 524247.00166994333
+    }
+  }
+]```
 
 
 
