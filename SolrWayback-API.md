@@ -1055,6 +1055,7 @@ Reponse:
 
 ### Statistics querystats
 Service path: /services/frontend/d/statistics/querystats
+
 Example url:
 
 ```
